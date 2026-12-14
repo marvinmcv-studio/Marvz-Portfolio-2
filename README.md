@@ -1,5 +1,7 @@
 # Marvz Studio · Portfolio
 
+The home page (`/`) is an interactive landing page: a cartoon Marvin you can stretch, a physics playground of services, a motion lab and a 4-step WhatsApp quote funnel. The project canvas described below now lives at **/projects/**.
+
 A bird's-eye, draggable canvas of every website and app I've built. Visitors can open any project in a detail drawer and click through to the live site. The layout is inspired by agency "labs" portfolios.
 
 It's static HTML, CSS and JS with no build step, so it deploys as-is. Cloudflare Pages is the intended host (see Deploy). `vercel.json` is still in the repo for the existing Vercel project; Pages ignores it and uses `_headers` instead.

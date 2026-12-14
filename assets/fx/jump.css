@@ -1,0 +1,16 @@
+/* Marvz Studio · Jumping letters (see jump.js) */
+.jw { display: inline-block; white-space: nowrap; }
+.jl { display: inline-block; transition: color .5s ease; will-change: transform; }
+.jl.is-hop { color: var(--jc, #ff3831); animation: jl-hop .72s cubic-bezier(.3, 1.6, .5, 1); }
+@keyframes jl-hop {
+  0% { transform: translateY(0) scale(1, 1); }
+  18% { transform: translateY(0) scale(1.12, .84); }
+  42% { transform: translateY(-.32em) rotate(var(--jr, 0deg)) scale(.92, 1.12); }
+  70% { transform: translateY(0) scale(1.08, .92); }
+  86% { transform: translateY(-.05em) scale(.98, 1.02); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+.sr-jump { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .jl.is-hop { animation: none; }
+}

@@ -651,3 +651,32 @@ main, .foot { position: relative; z-index: 2; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Photo in the hero ---------- */
+.avatar__photo { object-position: 50% 14%; }
+.avatar.has-photo .avatar__frame { background: #e9e6e1; }
+
+/* ---------- Tilt cards (assets/fx/tilt.js) ---------- */
+.tilt { position: relative; transition: transform .6s var(--ease); transform-style: preserve-3d; }
+.tilt::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(circle at var(--gx, 50%) var(--gy, 0%), rgba(255, 255, 255, .16), transparent 45%); opacity: 0; transition: opacity .4s; z-index: 3; }
+.tilt.is-tilting { transition: transform .12s linear; }
+.tilt.is-tilting::after { opacity: 1; }
+.case__media .tilt { display: block; border-radius: 12px; }
+
+/* ---------- Screenshot river on /marvin/work/ ---------- */
+.river { display: grid; gap: 14px; margin: 10px 0 clamp(40px, 6vw, 80px); overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.river__row { overflow: hidden; }
+.river__track { display: flex; gap: 14px; width: max-content; animation: river 80s linear infinite; }
+.river__row--rev .river__track { animation-direction: reverse; animation-duration: 95s; }
+.river__track img { width: clamp(190px, 20vw, 280px); height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid var(--cream-15); transform: rotate(-1.5deg); transition: transform .5s var(--ease); }
+.river__row--rev .river__track img { transform: rotate(1.5deg); }
+.river:hover .river__track { animation-play-state: paused; }
+@keyframes river { to { transform: translateX(-50%); } }
+
+/* ---------- WhatsApp funnel on the pricing page ---------- */
+.wafsec { max-width: var(--max); margin: 0 auto; padding: clamp(70px, 9vw, 130px) var(--pad); display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.wafsec__intro { position: sticky; top: 110px; }
+.wafsec__intro > p { color: var(--cream-80); margin-top: 18px; }
+.wafsec__alt { color: var(--cream-60) !important; }
+@media (max-width: 900px) { .wafsec { grid-template-columns: minmax(0, 1fr); } .wafsec__intro { position: static; } }
+@media (prefers-reduced-motion: reduce) { .river__track { animation: none; } }

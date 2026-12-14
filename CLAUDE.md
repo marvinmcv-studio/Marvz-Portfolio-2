@@ -12,12 +12,17 @@ The owner wants every finished change live on Cloudflare without being asked.
 ## Before shipping
 ```bash
 python3 -m http.server 4173 &
+node tests/home.e2e.js                   # home page, Terms, /projects/ canvas, 5 devices
 node tests/marvin.e2e.js                 # /marvin/ site, 6 devices
+node tests/e2e.js                        # /projects/ canvas and case studies
 node tests/marvin.functions.test.mjs     # /api/book, /api/assistant
 node tests/functions.test.mjs            # /api/lead, /api/speed
 BASE_URL=https://marvzstudio.com node tests/marvin.e2e.js   # after deploy (bookings and AI are stubbed)
 ```
 
 ## Content
+- `/` is the home page (`index.html`, `assets/home/`): the squishy Marvin (`squish.js`), the services playground (`playground.js`, Matter.js in `assets/vendor/`) and the motion lab. Shared effects in `assets/fx/`: jumping-letter titles (`jump.js`, opt in with `data-jump` or `data-jump-auto` on `<body>`), the 4-step WhatsApp funnel (`wa-funnel.js`, drop in `<div data-wa-funnel>`) and tilt cards (`tilt.js`).
+- The drag-around project canvas lives at `/projects/` (`projects/index.html`, `app.js`, `content.js`). `scripts/seo.js` and the admin write `projects/index.html`.
+- `/terms/` holds the concept-work disclaimer. Keep it in sync with the footer note.
 - `/marvin/` pages are generated: edit `marvin/kb.js`, then run `node scripts/marvin-site.js` and `node scripts/seo.js`.
 - Copy style: direct, outcome-first, Hormozi value equation (see `docs/pricing-research.md`).

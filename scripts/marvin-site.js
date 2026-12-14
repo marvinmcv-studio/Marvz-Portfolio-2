@@ -43,10 +43,12 @@ const V = "4"; // bump to bust caches of marvin.css / js
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,400..700,100,1&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/fx/jump.css?v=${V}">
+<link rel="stylesheet" href="/assets/fx/wa-funnel.css?v=${V}">
 <link rel="stylesheet" href="/marvin/marvin.css?v=${V}">
 <script>document.documentElement.classList.add("js");</script>
 </head>
-<body${body}>
+<body${body} data-jump-auto="h1,h2,.h2">
 <a class="skip" href="#main">Skip to content</a>
 `;
 
@@ -63,6 +65,7 @@ const V = "4"; // bump to bust caches of marvin.css / js
     </div>
     ${navLink("/marvin/process/", "How it works", cur)}
     ${navLink("/marvin/process/#pricing", "Pricing", "")}
+    <a href="/projects/">Projects</a>
   </nav>
   <div class="nav__cta">
     <a class="btn btn--line btn--sm hide-md" href="${WA_HELLO}" target="_blank" rel="noopener">WhatsApp</a>
@@ -76,6 +79,7 @@ const V = "4"; // bump to bust caches of marvin.css / js
     ${CATEGORIES.map((c) => `<a href="${c.path}">${esc(c.tab)}</a>`).join("\n    ")}
     <a href="/marvin/process/">How it works</a>
     <a href="/marvin/process/#pricing">Pricing</a>
+    <a href="/projects/">Projects</a>
   </nav>
   <div class="sheet__cta">
     <a class="btn btn--red" href="/marvin/book/">Book a free call</a>
@@ -104,11 +108,11 @@ const V = "4"; // bump to bust caches of marvin.css / js
       <p class="foot__line">Websites, stores, apps, systems and AI that pay for themselves. Built in Santa Cruz, Bolivia, for businesses everywhere.</p>
     </div>
     <nav aria-label="Services"><p class="mono">Work</p>${CATEGORIES.map((c) => `<a href="${c.path}">${esc(c.tab)}</a>`).join("")}</nav>
-    <nav aria-label="Studio"><p class="mono">Studio</p><a href="/marvin/process/">How it works</a><a href="/marvin/process/#pricing">Pricing</a><a href="/marvin/book/">Book a call</a><a href="/scan/?from=marvin">Free leak scan</a><a href="/">Portfolio canvas</a></nav>
-    <nav aria-label="Contact"><p class="mono">Talk</p><a href="${WA_HELLO}" target="_blank" rel="noopener">WhatsApp</a><a href="/marvin/book/">Google Meet / Zoom</a><a href="https://github.com/marvinmcv-svg" target="_blank" rel="noopener">GitHub</a></nav>
+    <nav aria-label="Studio"><p class="mono">Studio</p><a href="/marvin/process/">How it works</a><a href="/marvin/process/#pricing">Pricing</a><a href="/marvin/book/">Book a call</a><a href="/scan/?from=marvin">Free leak scan</a><a href="/projects/">Projects canvas</a><a href="/">Marvz Studio home</a></nav>
+    <nav aria-label="Contact"><p class="mono">Talk</p><a href="${WA_HELLO}" target="_blank" rel="noopener">WhatsApp</a><a href="/marvin/book/">Google Meet / Zoom</a><a href="https://github.com/marvinmcv-svg" target="_blank" rel="noopener">GitHub</a><a href="/terms/">Terms</a></nav>
   </div>
   <div class="foot__big" aria-hidden="true">MARVIN</div>
-  <div class="foot__row mono"><span>© <span data-year>2026</span> Marvz Studio</span><span>Designed &amp; built by Marvin, with AI</span></div>
+  <div class="foot__row mono"><span>© <span data-year>2026</span> Marvz Studio</span><span>All designs are mine. Some are live client work, some are concept work. <a href="/terms/">Terms</a></span></div>
 </footer>
 `;
 
@@ -135,6 +139,9 @@ const V = "4"; // bump to bust caches of marvin.css / js
   </section>
 </div>
 <script type="module" src="/marvin/site.js?v=${V}"></script>
+<script src="/assets/fx/jump.js?v=${V}" defer></script>
+<script src="/assets/fx/wa-funnel.js?v=${V}" defer></script>
+<script src="/assets/fx/tilt.js?v=${V}" defer></script>
 ${scripts}
 </body>
 </html>
@@ -198,7 +205,7 @@ ${scripts}
 
   const workCard = (slug, cat) => {
     const p = PROJECTS[slug];
-    return `<a class="wcard" href="${cat.path}#${slug}" data-cursor="Read">
+    return `<a class="wcard tilt" href="${cat.path}#${slug}" data-cursor="Read">
       ${browser(slug, p.name)}
       <div class="wcard__meta"><span class="mono">${esc(p.sector)}</span><h3>${esc(p.name)}</h3><p>${esc(p.result)}</p></div>
     </a>`;
@@ -397,7 +404,7 @@ ${tail(`<script src="/marvin/marvin.js?v=${V}" defer></script>`)}`;
     return `
 <article class="case reveal" id="${slug}">
   <div class="case__media">
-    <a href="${p.url}" target="_blank" rel="noopener" aria-label="Open the live ${esc(p.name)} site">${browser(slug, p.name, "sm", i === 0)}</a>
+    <a class="tilt" href="${p.url}" target="_blank" rel="noopener" aria-label="Open the live ${esc(p.name)} site">${browser(slug, p.name, "sm", i === 0)}</a>
     <div class="case__links mono"><a class="link-u" href="${p.url}" target="_blank" rel="noopener">Visit live site ↗</a>${p.caseUrl ? `<a class="link-u" href="${p.caseUrl}">Full case study →</a>` : ""}</div>
   </div>
   <div class="case__body">
@@ -465,6 +472,9 @@ ${footer()}${tail()}`;
   <h1 class="phero__title">Pick your problem. <em>See how I solved it.</em></h1>
   <p class="phero__lead">Every project below is live. Open it on your phone. Then read what was broken, what I built and how, step by step.</p>
 </section>
+<section class="river" aria-hidden="true">
+  ${[0, 1].map((r) => `<div class="river__row${r ? " river__row--rev" : ""}"><div class="river__track">${Object.keys(PROJECTS).filter((_, i) => i % 2 === r).concat(Object.keys(PROJECTS).filter((_, i) => i % 2 === r)).map((s) => `<img loading="lazy" decoding="async" src="${img(s, "xs")}" alt="" width="480" height="300">`).join("")}</div></div>`).join("")}
+</section>
 ${CATEGORIES.map((c) => `
 <section class="wsec reveal">
   <div class="wsec__head"><div><p class="kicker"><span class="dot"></span>${esc(c.outcome)}</p><h2 class="h2">${esc(c.title)} <em>${esc(c.em)}</em></h2></div><a class="btn btn--line" href="${c.path}">See all ${c.projects.length} <span class="btn__arrow">→</span></a></div>
@@ -515,6 +525,15 @@ ${footer()}${tail()}`;
 <section class="faq">
   <div class="sec-head"><p class="kicker"><span class="dot"></span>Questions</p><h2 class="h2">Straight <em>answers.</em></h2></div>
   ${FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n  ")}
+</section>
+<section class="wafsec" id="quote" aria-labelledby="wafTitle">
+  <div class="wafsec__intro">
+    <p class="kicker"><span class="dot"></span>4 steps · about a minute</p>
+    <h2 class="h2" id="wafTitle">Get your price <em>on WhatsApp.</em></h2>
+    <p>Answer four quick questions. WhatsApp opens with your brief already written, so you just press send. I reply with a fixed price and a launch date.</p>
+    <p class="wafsec__alt">Rather talk? <a href="/marvin/book/">Book a free 20-minute call</a>.</p>
+  </div>
+  <div data-wa-funnel data-source="pricing"></div>
 </section>
 ${ctaBand()}
 </main>

@@ -616,7 +616,7 @@ function setLang(next, { boot = false } = {}) {
   $$("[data-setlang]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setlang === lang)));
   renderViewBtn();
   const canonical = $('link[rel="canonical"]');
-  if (canonical) canonical.href = `${location.origin}/${lang === "es" ? "?lang=es" : ""}`;
+  if (canonical) canonical.href = `${location.origin}/projects/${lang === "es" ? "?lang=es" : ""}`;
   if (boot) return;
 
   try { localStorage.setItem("lang", lang); } catch (e) {}

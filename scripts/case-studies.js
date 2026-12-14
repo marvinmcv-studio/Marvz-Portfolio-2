@@ -225,7 +225,7 @@ const UI = {
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const pagePath = (slug, lang) => `/work/${slug}/${lang === "es" ? "es/" : ""}`;
-const home = (lang) => (lang === "es" ? "/?lang=es" : "/");
+const home = (lang) => (lang === "es" ? "/projects/?lang=es" : "/projects/"); // the project canvas
 
 // In-memory va() queue, shared with index.html. Does not load or send analytics.
 const ANALYTICS = `<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>`;
@@ -236,7 +236,7 @@ function page(c, lang, next) {
   const desc = d.summary.split(". ").slice(0, 2).join(". ").replace(/\.?$/, ".");
   const img = (n, alt, w = 1440, h = 900, cls = "") => `<img src="/assets/case/${n}.webp" ${w > 1000 ? `srcset="/assets/case/${n}-sm.webp 800w, /assets/case/${n}.webp 1440w" sizes="(max-width: 860px) 100vw, 70vw"` : ""} width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy"${cls ? ` class="${cls}"` : ""}>`;
   const pkg = d.pkg[0] === "custom"
-    ? `<div class="pkgnote"><p>${d.pkg[1]}</p><a class="btn btn--line" href="/#start" data-track="Case Start Project" data-track-project="${c.slug}">${u.custom}</a></div>`
+    ? `<div class="pkgnote"><p>${d.pkg[1]}</p><a class="btn btn--line" href="/projects/#start" data-track="Case Start Project" data-track-project="${c.slug}">${u.custom}</a></div>`
     : `<div class="pkgnote"><p><span class="mono">${u.pkgLabel} · ${d.pkg[0]}</span>${d.pkg[1]}</p><a class="btn btn--line" href="${home(lang)}#pricing" data-track="Case Pricing" data-track-project="${c.slug}">${u.pricing}</a></div>`;
   const ld = {
     "@context": "https://schema.org",
@@ -283,11 +283,11 @@ ${lang === "en" ? `<script>try{if(localStorage.getItem("lang")==="es"&&!/[?&]lan
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="${home(lang)}">Marvz <em>Studio</em></a>
+  <a class="brand" href="/">Marvz <em>Studio</em></a>
   <nav class="top__nav mono">
     <a class="link hide-sm" href="${home(lang)}">← ${u.back}</a>
     <a class="lang" href="${pagePath(c.slug, u.other)}${u.other === "en" ? "?lang=en" : ""}" hreflang="${u.other}" lang="${u.other}" aria-label="${u.otherName}" data-setlang="${u.other}">${u.otherLabel}</a>
-    <a class="btn btn--red" href="/#start" data-track="Case Start Project" data-track-project="${c.slug}">${u.start}</a>
+    <a class="btn btn--red" href="/projects/#start" data-track="Case Start Project" data-track-project="${c.slug}">${u.start}</a>
   </nav>
 </header>
 <main class="case">
@@ -340,7 +340,7 @@ ${lang === "en" ? `<script>try{if(localStorage.getItem("lang")==="es"&&!/[?&]lan
       <h2>${u.ctaTitle}</h2>
       <p>${u.ctaText}</p>
     </div>
-    <a class="btn btn--red" href="/#start" data-track="Case Start Project" data-track-project="${c.slug}">${u.start}</a>
+    <a class="btn btn--red" href="/projects/#start" data-track="Case Start Project" data-track-project="${c.slug}">${u.start}</a>
   </section>
 </main>
 <footer class="case__foot mono">

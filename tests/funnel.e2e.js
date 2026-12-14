@@ -112,7 +112,7 @@ async function runScan(page, d, { lang, sector, qualified }) {
     // Entry points on the home page and in Pricing.
     d = `${dev} · entry points`;
     await page.evaluate(() => localStorage.setItem("lang", "en"));
-    await page.goto(BASE, { waitUntil: "networkidle" });
+    await page.goto(BASE + "projects/", { waitUntil: "networkidle" });
     check(d, "hero links to the scan", await page.locator(".hero__scan").isVisible());
     await page.locator(".hero [data-open='pricing']").click();
     await page.waitForTimeout(400);

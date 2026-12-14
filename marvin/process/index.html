@@ -19,10 +19,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,400..700,100,1&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/fx/jump.css?v=4">
+<link rel="stylesheet" href="/assets/fx/wa-funnel.css?v=4">
 <link rel="stylesheet" href="/marvin/marvin.css?v=4">
 <script>document.documentElement.classList.add("js");</script>
 </head>
-<body class="sub">
+<body class="sub" data-jump-auto="h1,h2,.h2">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -40,6 +42,7 @@
     </div>
     <a href="/marvin/process/" aria-current="page">How it works</a>
     <a href="/marvin/process/#pricing">Pricing</a>
+    <a href="/projects/">Projects</a>
   </nav>
   <div class="nav__cta">
     <a class="btn btn--line btn--sm hide-md" href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a>
@@ -57,6 +60,7 @@
     <a href="/marvin/work/systems/">CRMs &amp; ERPs</a>
     <a href="/marvin/process/">How it works</a>
     <a href="/marvin/process/#pricing">Pricing</a>
+    <a href="/projects/">Projects</a>
   </nav>
   <div class="sheet__cta">
     <a class="btn btn--red" href="/marvin/book/">Book a free call</a>
@@ -111,6 +115,15 @@
   <details><summary>Who owns the site?</summary><p>You do. Code, domain, content and customer data.</p></details>
   <details><summary>Can I pay in installments?</summary><p>Yes. In your own currency, by card or bank transfer.</p></details>
 </section>
+<section class="wafsec" id="quote" aria-labelledby="wafTitle">
+  <div class="wafsec__intro">
+    <p class="kicker"><span class="dot"></span>4 steps · about a minute</p>
+    <h2 class="h2" id="wafTitle">Get your price <em>on WhatsApp.</em></h2>
+    <p>Answer four quick questions. WhatsApp opens with your brief already written, so you just press send. I reply with a fixed price and a launch date.</p>
+    <p class="wafsec__alt">Rather talk? <a href="/marvin/book/">Book a free 20-minute call</a>.</p>
+  </div>
+  <div data-wa-funnel data-source="pricing"></div>
+</section>
 
 <section class="band" aria-label="Book a call">
   <p class="kicker"><span class="dot"></span>4 new projects a month</p>
@@ -131,11 +144,11 @@
       <p class="foot__line">Websites, stores, apps, systems and AI that pay for themselves. Built in Santa Cruz, Bolivia, for businesses everywhere.</p>
     </div>
     <nav aria-label="Services"><p class="mono">Work</p><a href="/marvin/work/websites/">Websites</a><a href="/marvin/work/stores/">Online stores</a><a href="/marvin/work/ai/">AI &amp; chatbots</a><a href="/marvin/work/apps/">Mobile apps</a><a href="/marvin/work/systems/">CRMs &amp; ERPs</a></nav>
-    <nav aria-label="Studio"><p class="mono">Studio</p><a href="/marvin/process/">How it works</a><a href="/marvin/process/#pricing">Pricing</a><a href="/marvin/book/">Book a call</a><a href="/scan/?from=marvin">Free leak scan</a><a href="/">Portfolio canvas</a></nav>
-    <nav aria-label="Contact"><p class="mono">Talk</p><a href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a><a href="/marvin/book/">Google Meet / Zoom</a><a href="https://github.com/marvinmcv-svg" target="_blank" rel="noopener">GitHub</a></nav>
+    <nav aria-label="Studio"><p class="mono">Studio</p><a href="/marvin/process/">How it works</a><a href="/marvin/process/#pricing">Pricing</a><a href="/marvin/book/">Book a call</a><a href="/scan/?from=marvin">Free leak scan</a><a href="/projects/">Projects canvas</a><a href="/">Marvz Studio home</a></nav>
+    <nav aria-label="Contact"><p class="mono">Talk</p><a href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a><a href="/marvin/book/">Google Meet / Zoom</a><a href="https://github.com/marvinmcv-svg" target="_blank" rel="noopener">GitHub</a><a href="/terms/">Terms</a></nav>
   </div>
   <div class="foot__big" aria-hidden="true">MARVIN</div>
-  <div class="foot__row mono"><span>© <span data-year>2026</span> Marvz Studio</span><span>Designed &amp; built by Marvin, with AI</span></div>
+  <div class="foot__row mono"><span>© <span data-year>2026</span> Marvz Studio</span><span>All designs are mine. Some are live client work, some are concept work. <a href="/terms/">Terms</a></span></div>
 </footer>
 
 <div class="rx" id="rx" data-state="closed">
@@ -160,6 +173,9 @@
   </section>
 </div>
 <script type="module" src="/marvin/site.js?v=4"></script>
+<script src="/assets/fx/jump.js?v=4" defer></script>
+<script src="/assets/fx/wa-funnel.js?v=4" defer></script>
+<script src="/assets/fx/tilt.js?v=4" defer></script>
 
 </body>
 </html>
