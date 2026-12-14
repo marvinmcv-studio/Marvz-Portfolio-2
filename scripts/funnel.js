@@ -98,18 +98,18 @@ ${extra}${l === "en" ? `<script>try{var l=localStorage.getItem("lang");if((l==="
 </head>
 <body class="fx-page">
 <header class="top">
-  <a class="brand" href="/${l === "es" ? "?lang=es" : ""}">Marvz <em>Studio</em></a>
+  <a class="brand" href="/">Marvz <em>Studio</em></a>
   <nav class="top__nav mono">
-    <a class="link hide-sm" href="/${l === "es" ? "?lang=es" : ""}">${l === "es" ? "← Proyectos" : "← All work"}</a>
+    <a class="link hide-sm" href="/projects/${l === "es" ? "?lang=es" : ""}">${l === "es" ? "← Proyectos" : "← All work"}</a>
     ${base === "scan" ? `<a class="link hide-sm" href="/services/${l === "es" ? "es/" : ""}">${l === "es" ? "Servicios" : "Services"}</a>` : `<a class="link hide-sm" href="/scan/${l === "es" ? "es/" : ""}">${l === "es" ? "Escaneo gratis" : "Free scan"}</a>`}
     <a class="lang" href="/${base}/${other === "es" ? "es/" : ""}${other === "en" ? "?lang=en" : ""}" hreflang="${other}" lang="${other}" aria-label="${other === "es" ? "Español" : "English"}" data-setlang="${other}">${other.toUpperCase()}</a>
-    <a class="btn btn--red" href="/#start">${l === "es" ? "Empezar un proyecto" : "Start a project"}</a>
+    <a class="btn btn--red" href="/projects/#start">${l === "es" ? "Empezar un proyecto" : "Start a project"}</a>
   </nav>
 </header>
 `;
 }
 const foot = (l) => `<footer class="case__foot mono">
-  <a href="/${l === "es" ? "?lang=es" : ""}">${FN.SVC[l].allWork}</a>
+  <a href="/projects/${l === "es" ? "?lang=es" : ""}">${FN.SVC[l].allWork}</a>
   <span>${FN.SVC[l].foot}</span>
 </footer>
 <script src="/funnel/prices.js"></script>
@@ -127,7 +127,7 @@ function servicesPage(l) {
   const arts = FN.SERVICES.map((s, i) => {
     const c = s[l];
     const stats = s.cost.map(([n, k], j) => `<div><b>${esc(n)}</b><span>${esc(c.costText[j])}${cite(k)}</span></div>`).join("");
-    const proofHref = s.proof && (l === "es" && s.proof.es ? s.proof.es : s.proof.href + (l === "es" && s.proof.href === "/" ? "?lang=es" : ""));
+    const proofHref = s.proof && (l === "es" && s.proof.es ? s.proof.es : (s.proof.href === "/" ? "/projects/" : s.proof.href) + (l === "es" && s.proof.href === "/" ? "?lang=es" : ""));
     const proofText = typeof c.proofText === "function" ? c.proofText(PRICES.projects) : c.proofText;
     const quoteMsg = l === "es" ? `¡Hola Marvz! 👋 Me interesa: ${c.name}. ¿Me ayudas con una cotización?` : `Hi Marvz! 👋 I'm interested in: ${c.name}. Can you help me with a quote?`;
     return `
@@ -182,7 +182,7 @@ function servicesPage(l) {
     <p class="fx-hero__lead">${T.lead}</p>
     <div class="fx-ctas">
       <a class="btn btn--red" href="${scanUrl}?from=services" data-track="Services Scan" data-track-service="hero">${T.ctaScan}</a>
-      <a class="btn btn--line" href="/${l === "es" ? "?lang=es" : ""}#pricing">${T.ctaPricing}</a>
+      <a class="btn btn--line" href="/projects/${l === "es" ? "?lang=es" : ""}#pricing">${T.ctaPricing}</a>
     </div>
     <p class="fx-note">${T.ctaNote}</p>
   </section>
@@ -204,7 +204,7 @@ ${arts}
     <p class="mono case__eyebrow"><span class="dot"></span>${T.gEyebrow}</p>
     <h2 class="fx-sec__title">${T.gTitle}</h2>
     <ul class="fx-guars">${T.guar.map(([h, p]) => `<li><strong>${h}</strong><span>${p}</span></li>`).join("")}</ul>
-    <a class="link mono" href="/${l === "es" ? "?lang=es" : ""}#pricing">${T.gLink}</a>
+    <a class="link mono" href="/projects/${l === "es" ? "?lang=es" : ""}#pricing">${T.gLink}</a>
   </section>
 
   <section class="case__cta fx-final">
@@ -239,7 +239,7 @@ function scanPage(l) {
     <p class="fx-note">${T.startNote}</p>
     <p class="fx-note scan__why">${T.why}</p>
     <p class="mono scan__proof">${T.proof(PRICES.projects)}</p>
-    <noscript><p class="fx-note">${T.noscript} <a href="/#start">marvzstudio.com</a></p></noscript>
+    <noscript><p class="fx-note">${T.noscript} <a href="/projects/#start">marvzstudio.com</a></p></noscript>
   </section>
   <section class="scan__app" id="scanApp" aria-live="polite" hidden></section>
 </main>

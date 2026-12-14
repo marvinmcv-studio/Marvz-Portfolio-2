@@ -48,7 +48,7 @@ async function run(browser, [dev, opts]) {
   const isOpen = (sel) => page.locator(sel).evaluate((el) => el.getAttribute("aria-hidden") === "false");
   const vw = page.viewportSize().width;
 
-  await page.goto(BASE, { waitUntil: "networkidle" });
+  await page.goto(BASE + "projects/", { waitUntil: "networkidle" });
   await page.waitForFunction(() => document.body.classList.contains("is-ready"), null, { timeout: 5000 });
   await page.screenshot({ path: `${SHOTS}/${dev}-1-canvas.png` });
 
@@ -264,7 +264,7 @@ async function run(browser, [dev, opts]) {
 
   // Deep links: on a fresh load and when the hash changes.
   await page.goto("about:blank");
-  await page.goto(BASE + "#helibol", { waitUntil: "networkidle" });
+  await page.goto(BASE + "projects/#helibol", { waitUntil: "networkidle" });
   await page.waitForTimeout(1900);
   check(dev, "deep link on load", (await isOpen("#drawer")) && (await page.locator("#dTitle").textContent()) === "Helibol");
   await page.evaluate(() => { location.hash = "#bloom"; });
@@ -316,7 +316,7 @@ async function runSpanish(browser, [dev, opts]) {
   const tap = (loc) => (touch ? loc.tap() : loc.click());
   const vw = page.viewportSize().width;
 
-  await page.goto(BASE, { waitUntil: "networkidle" });
+  await page.goto(BASE + "projects/", { waitUntil: "networkidle" });
   await page.waitForFunction(() => document.body.classList.contains("is-ready"), null, { timeout: 5000 });
   check(d, "browser language picks Spanish", (await page.evaluate(() => document.documentElement.lang)) === "es");
   check(d, "hero and title in Spanish", /hechos para rendir/.test(await page.locator(".hero__title").textContent()) && /Sitios web/.test(await page.title()));

@@ -41,7 +41,7 @@ async function layoutProblems(page) {
     const vw = document.documentElement.clientWidth;
     const out = [];
     if (document.documentElement.scrollWidth > vw + 1) out.push(`page scrolls sideways by ${document.documentElement.scrollWidth - vw}px`);
-    const skip = ".marquee, .wall, .tabs, .bk__days, .pills, .rx__chips, .foot__big, .ai__glow, .cursor, .peek, .grain, .field, .avatar__halo, .nav__menu, .sheet[hidden], .pre, .rx__panel[hidden], .sr, .hp";
+    const skip = ".marquee, .river, .sr-jump, .wall, .tabs, .bk__days, .pills, .rx__chips, .foot__big, .ai__glow, .cursor, .peek, .grain, .field, .avatar__halo, .nav__menu, .sheet[hidden], .pre, .rx__panel[hidden], .sr, .hp";
     for (const el of document.querySelectorAll("main *, header *, footer *")) {
       if (el.closest(skip)) continue;
       const cs = getComputedStyle(el);
