@@ -3,361 +3,532 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Marvin · UX Web Designer &amp; AI Specialist · Marvz Studio</title>
-<meta name="description" content="Marvin is a UX web designer and AI specialist in Santa Cruz, Bolivia. 50 live websites and apps, many with AI assistants built in. Strategy, design, code and copy by one person.">
+<title>Marvin · Websites, stores, apps &amp; AI that sell · Marvz Studio</title>
+<meta name="description" content="Marvin designs and builds websites, online stores, AI receptionists, chatbots, automations, mobile apps, CRMs and ERPs that pay for themselves. 50 live projects. Book a free call.">
 <meta name="theme-color" content="#0e0d0d">
 <link rel="canonical" href="https://marvzstudio.com/marvin/">
-<meta property="og:type" content="profile">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Marvz Studio">
 <meta property="og:url" content="https://marvzstudio.com/marvin/">
-<meta property="og:title" content="Marvin · UX Web Designer &amp; AI Specialist">
-<meta property="og:description" content="Websites and apps that feel premium, think for themselves and earn their keep. 50 live projects, designed and built by one person.">
+<meta property="og:title" content="Marvin · Websites, stores, apps &amp; AI that sell · Marvz Studio">
+<meta property="og:description" content="Marvin designs and builds websites, online stores, AI receptionists, chatbots, automations, mobile apps, CRMs and ERPs that pay for themselves. 50 live projects. Book a free call.">
 <meta property="og:image" content="https://marvzstudio.com/assets/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Roboto+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="/marvin/marvin.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,400..700,100,1&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/marvin/marvin.css?v=4">
 <script>document.documentElement.classList.add("js");</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Marvin","alternateName":"Marvz","jobTitle":"UX Web Designer & AI Specialist","worksFor":{"@type":"Organization","name":"Marvz Studio","url":"https://marvzstudio.com"},"address":{"@type":"PostalAddress","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"knowsAbout":["UX design","UI design","Web development","AI assistants","Conversion optimization","Motion design"],"sameAs":["https://github.com/marvinmcv-svg"]}}</script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- Preloader -->
-<div class="pre" id="pre" aria-hidden="true">
-  <div class="pre__grid"></div>
-  <div class="pre__name">
-    <span class="pre__line"><span>Marvin</span></span>
-    <span class="pre__line"><em>UX × AI</em></span>
-  </div>
-  <div class="pre__count mono"><span id="preNum">000</span><span>%</span></div>
-  <div class="pre__bar"><i id="preBar"></i></div>
-  <div class="pre__curtain"></div>
-</div>
-
-<!-- Cursor -->
+<div class="pre" id="pre" aria-hidden="true"><div class="pre__name"><span>Marvin</span></div><div class="pre__bar"><i id="preBar"></i></div></div>
 <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__label" id="cursorLabel"></span></div>
-<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
-
-<!-- Ambient -->
 <canvas class="field" id="field" aria-hidden="true"></canvas>
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"><i id="progress"></i></div>
-
-<!-- Floating preview for the services list -->
 <div class="peek" id="peek" aria-hidden="true"><div class="peek__inner" id="peekInner"></div></div>
 
 <header class="nav" id="nav">
-  <a class="nav__brand magnetic" href="/" aria-label="Marvz Studio home">Marvz <em>Studio</em></a>
-  <nav class="nav__links mono" aria-label="Sections">
-    <a href="#work" data-scramble>Work</a>
-    <a href="#services" data-scramble>Services</a>
-    <a href="#ai" data-scramble>AI</a>
-    <a href="#process" data-scramble>Process</a>
+  <a class="nav__brand" href="/marvin/" aria-label="Marvin · Marvz Studio, home"><span class="nav__mark" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ff3831"/><path d="M32 13c13 0 20 8 20 21 0 13-9 22-20 22S12 47 12 34c0-13 7-21 20-21z" fill="#d9996f"/><path d="M12 33c-2-15 6-24 20-24 12 0 20 6 21 17-3-5-7-8-12-9-7 3-15 3-22 1-4 3-6 9-7 15z" fill="#21160f"/><ellipse cx="25" cy="35" rx="4.6" ry="5.4" fill="#fff"/><ellipse cx="39" cy="35" rx="4.6" ry="5.4" fill="#fff"/><circle cx="25.5" cy="36" r="2.8" fill="#2a170b"/><circle cx="39.5" cy="36" r="2.8" fill="#2a170b"/><path d="M26 45c4 4 8 4 12 0" stroke="#5b1d16" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></span>Marvin<span class="nav__studio">/ Marvz Studio</span></a>
+  <nav class="nav__links" aria-label="Main">
+    <div class="nav__drop">
+      <a href="/marvin/work/">Work <span aria-hidden="true">▾</span></a>
+      <div class="nav__menu">
+        <a href="/marvin/work/websites/"><span>Websites</span><small>More enquiries from the same traffic.</small></a>
+        <a href="/marvin/work/stores/"><span>Online stores</span><small>Keep 100% of every sale.</small></a>
+        <a href="/marvin/work/ai/"><span>AI &amp; chatbots</span><small>Every message answered in seconds. 24/7.</small></a>
+        <a href="/marvin/work/apps/"><span>Mobile apps</span><small>An app on your customer's home screen.</small></a>
+        <a href="/marvin/work/systems/"><span>CRMs &amp; ERPs</span><small>One place to run the business. From your phone.</small></a>
+      </div>
+    </div>
+    <a href="/marvin/process/">How it works</a>
+    <a href="/marvin/process/#pricing">Pricing</a>
   </nav>
-  <div class="nav__meta mono">
-    <span class="nav__status"><i class="pulse"></i>Taking projects</span>
-    <span class="nav__clock" id="clock">SCZ --:--</span>
+  <div class="nav__cta">
+    <a class="btn btn--line btn--sm hide-md" href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn--red btn--sm" href="/marvin/book/" data-track="nav-book"><span>Book a call</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i></button>
   </div>
-  <a class="btn btn--light magnetic" href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" data-cursor="Say hi"><span class="btn__txt" data-roll="Let's talk">Let's talk</span><span class="btn__dot"></span></a>
 </header>
+<div class="sheet" id="sheet" hidden>
+  <nav aria-label="Mobile">
+    <a href="/marvin/">Home</a>
+    <a href="/marvin/work/websites/">Websites</a>
+    <a href="/marvin/work/stores/">Online stores</a>
+    <a href="/marvin/work/ai/">AI &amp; chatbots</a>
+    <a href="/marvin/work/apps/">Mobile apps</a>
+    <a href="/marvin/work/systems/">CRMs &amp; ERPs</a>
+    <a href="/marvin/process/">How it works</a>
+    <a href="/marvin/process/#pricing">Pricing</a>
+  </nav>
+  <div class="sheet__cta">
+    <a class="btn btn--red" href="/marvin/book/">Book a free call</a>
+    <a class="btn btn--line" href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp me</a>
+  </div>
+</div>
 
 <main id="main">
 
-<!-- HERO -->
 <section class="hero" id="top">
-  <div class="hero__eyebrow mono reveal-up">
-    <span><i class="pulse"></i>UX Web Designer &amp; AI Specialist</span>
-    <span class="hide-sm">Santa Cruz, Bolivia · Working worldwide</span>
+  <div class="hero__eyebrow mono">
+    <span><i class="pulse"></i>Taking 4 new projects this month</span>
+    <span class="hide-sm">Santa Cruz, Bolivia → clients worldwide</span>
   </div>
 
-  <h1 class="hero__title" aria-label="Marvin. I design websites that think.">
-    <span class="row row--1"><span class="split" data-split>Marvin</span></span>
-    <span class="row row--2">
-      <span class="hero__sub split-w" data-split-words>designs websites</span>
-    </span>
-    <span class="row row--3">
-      <span class="hero__serif">that <em class="swap" id="swap"><span>think.</span></em></span>
-    </span>
-  </h1>
-
-  <figure class="portrait" id="portrait" data-cursor="Hello">
-    <div class="portrait__frame">
-      <div class="portrait__fallback" aria-hidden="true">
-        <svg viewBox="0 0 200 250" class="portrait__mono">
-          <defs>
-            <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#ff3831"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#fffddb"/>
-            </linearGradient>
-          </defs>
-          <text x="100" y="168" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="190" fill="url(#mg)">M</text>
-        </svg>
-        <div class="portrait__scan"></div>
-      </div>
-      <img class="portrait__img" src="/assets/marvin.jpg" alt="Marvin, UX web designer and AI specialist" width="800" height="1000" fetchpriority="high" onerror="this.closest('.portrait').classList.add('no-photo');this.remove()">
-      <div class="portrait__tint"></div>
+  <div class="hero__copy">
+    <h1 class="hero__title">
+      <span class="hero__name" data-split>Marvin</span>
+      <span class="hero__line hero__line--a"><span class="hero__verb">builds</span> <span class="rot rot--a" id="rotA" data-rot="[&quot;websites&quot;,&quot;online stores&quot;,&quot;AI automations&quot;,&quot;chatbots&quot;,&quot;AI receptionists&quot;,&quot;mobile apps&quot;,&quot;CRMs&quot;,&quot;ERPs&quot;,&quot;booking systems&quot;]" aria-hidden="true"><span class="rot__w">websites</span></span></span>
+      <span class="hero__line hero__line--b"><span class="hero__verb">that</span> <span class="rot rot--b" id="rotB" data-rot="[&quot;sell.&quot;,&quot;convert.&quot;,&quot;think.&quot;,&quot;book.&quot;,&quot;scale.&quot;,&quot;never sleep.&quot;,&quot;get paid.&quot;,&quot;grow.&quot;]" aria-hidden="true"><span class="rot__w">sell.</span></span></span>
+      <span class="sr">Marvin builds websites, online stores, AI automations, chatbots, AI receptionists, mobile apps, CRMs and ERPs that sell.</span>
+    </h1>
+    <p class="hero__lead">Most websites cost you money. Slow pages, unanswered messages, carts nobody finishes. I build the kind that pays for itself: it answers customers in seconds, books them and takes their money, even at 3 a.m. <b>50 live projects. One person, start to finish.</b></p>
+    <div class="hero__ctas">
+      <a class="btn btn--red btn--lg magnetic" href="/marvin/book/" data-cursor="Book" data-track="hero-book">Book a free 20-min call <span class="btn__arrow">→</span></a>
+      <a class="btn btn--line btn--lg magnetic" href="#work" data-cursor="Scroll">See the work</a>
     </div>
-    <figcaption class="portrait__cap mono"><span>Marvin</span><span>Est. Marvz Studio</span></figcaption>
-    <div class="portrait__chip chip--a mono"><i></i>AI assistants · 7 shipped</div>
-    <div class="portrait__chip chip--b mono"><i></i>50 live projects</div>
+    <ul class="hero__proof mono" aria-label="Highlights">
+      <li><b>50</b> live projects</li><li><b>7</b> AI assistants shipped</li><li><b>2–5</b> weeks to launch</li>
+    </ul>
+  </div>
+
+  <figure class="avatar" id="avatar" data-cursor="Hi!">
+    <div class="avatar__halo" aria-hidden="true"></div>
+    <div class="avatar__frame">
+      <svg class="toon toon--hero" viewBox="0 0 400 480" role="img" aria-label="Illustrated Marvin" data-toon>
+  <defs>
+    <radialGradient id="hero-skin" cx=".45" cy=".38" r=".75"><stop offset="0" stop-color="#e7b38c"/><stop offset=".65" stop-color="#cf9067"/><stop offset="1" stop-color="#a9694a"/></radialGradient>
+    <linearGradient id="hero-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a22"/><stop offset="1" stop-color="#16100d"/></linearGradient>
+    <linearGradient id="hero-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1a1a"/><stop offset="1" stop-color="#0b0a0a"/></linearGradient>
+    <radialGradient id="hero-iris" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#8a5a33"/><stop offset=".7" stop-color="#4b2c17"/><stop offset="1" stop-color="#2a170b"/></radialGradient>
+    <clipPath id="hero-eyeL"><ellipse cx="160" cy="232" rx="27" ry="31"/></clipPath>
+    <clipPath id="hero-eyeR"><ellipse cx="240" cy="232" rx="27" ry="31"/></clipPath>
+  </defs>
+  <g class="toon__body">
+    <path d="M44 480c8-74 62-112 156-112s148 38 156 112z" fill="url(#hero-hood)"/>
+    <path d="M150 372c14 20 32 30 50 30s36-10 50-30" fill="none" stroke="#2b2626" stroke-width="10" stroke-linecap="round"/>
+    <path d="M110 404c-6 22-8 46-6 76M290 404c6 22 8 46 6 76" stroke="#2b2626" stroke-width="4" fill="none" opacity=".7"/>
+    <rect x="168" y="300" width="64" height="80" rx="26" fill="#b87a55"/>
+    <path d="M120 388c0-46 36-70 80-70s80 24 80 70" fill="none" stroke="#ff3831" stroke-width="12" stroke-linecap="round" opacity=".95"/>
+    <rect x="102" y="382" width="34" height="46" rx="14" fill="#ff3831"/><rect x="264" y="382" width="34" height="46" rx="14" fill="#ff3831"/>
+  </g>
+  <g class="toon__head">
+    <path d="M94 214c-12-86 36-136 110-136 76 0 122 50 108 136-6-24-16-40-30-50H124c-14 10-24 26-30 50z" fill="url(#hero-hair)"/>
+    <ellipse cx="108" cy="240" rx="20" ry="28" fill="#c4825b"/><ellipse cx="292" cy="240" rx="20" ry="28" fill="#c4825b"/>
+    <path d="M200 104c66 0 104 46 104 116 0 74-44 128-104 128S96 294 96 220c0-70 38-116 104-116z" fill="url(#hero-skin)"/>
+    <ellipse cx="146" cy="278" rx="20" ry="12" fill="#ff6a5c" opacity=".28"/><ellipse cx="254" cy="278" rx="20" ry="12" fill="#ff6a5c" opacity=".28"/>
+    <path class="toon__hair" d="M98 214c-6-74 40-118 106-118 62 0 104 40 104 112-10-28-30-48-58-54-6 14-22 22-40 22 10-8 12-18 8-26-30 18-72 22-100 14-8 14-14 30-20 50z" fill="url(#hero-hair)"/>
+    <path d="M150 128c22-14 62-18 92-6M236 150c10-8 12-18 8-26" stroke="#6a4c3c" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+    <g class="toon__brows">
+      <rect class="toon__brow" x="132" y="186" width="50" height="11" rx="5.5" fill="#22160f" transform="rotate(-6 157 191)"/>
+      <rect class="toon__brow" x="218" y="186" width="50" height="11" rx="5.5" fill="#22160f" transform="rotate(6 243 191)"/>
+    </g>
+    <g class="toon__eyes">
+      <ellipse cx="160" cy="232" rx="27" ry="31" fill="#fffef6"/><ellipse cx="240" cy="232" rx="27" ry="31" fill="#fffef6"/>
+      <g clip-path="url(#hero-eyeL)"><g class="toon__pupil" data-eye="L"><circle cx="160" cy="234" r="16" fill="url(#hero-iris)"/><circle cx="160" cy="234" r="8" fill="#0c0705"/><circle cx="166" cy="227" r="5" fill="#fff"/><circle cx="155" cy="240" r="2.2" fill="#fff" opacity=".8"/></g></g>
+      <g clip-path="url(#hero-eyeR)"><g class="toon__pupil" data-eye="R"><circle cx="240" cy="234" r="16" fill="url(#hero-iris)"/><circle cx="240" cy="234" r="8" fill="#0c0705"/><circle cx="246" cy="227" r="5" fill="#fff"/><circle cx="235" cy="240" r="2.2" fill="#fff" opacity=".8"/></g></g>
+      <g class="toon__lids"><ellipse class="toon__lid" cx="160" cy="232" rx="29" ry="33" fill="#c98a62"/><ellipse class="toon__lid" cx="240" cy="232" rx="29" ry="33" fill="#c98a62"/></g>
+      <path d="M133 222c8-16 46-16 54 0M213 222c8-16 46-16 54 0" stroke="#22160f" stroke-width="4" fill="none" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <path d="M196 252c-6 14-8 24 0 28 6 3 12 2 16-1" fill="none" stroke="#9b5d3d" stroke-width="5" stroke-linecap="round"/>
+    <g class="toon__mouth">
+      <path d="M164 298c18 22 54 22 72 0-8 30-64 30-72 0z" fill="#5b1d16"/>
+      <path d="M170 299c16 8 44 8 60 0l-2 8c-18 6-38 6-56 0z" fill="#fff"/>
+      <path d="M182 318c10 4 26 4 36 0" stroke="#ff7b6b" stroke-width="6" stroke-linecap="round" fill="none" opacity=".8"/>
+    </g>
+    <path d="M128 314c18 40 52 52 72 52s54-12 72-52" fill="none" stroke="#2a1b14" stroke-width="3" opacity=".18"/>
+  </g>
+</svg>
+      <img class="avatar__photo" src="/assets/marvin.jpg" alt="Marvin" width="800" height="1000" onerror="this.remove()" onload="this.closest('.avatar').classList.add('has-photo')">
+    </div>
+    <div class="avatar__chip chip--a mono"><i></i>New order · Hattori</div>
+    <div class="avatar__chip chip--b mono"><i></i>Booking confirmed ✓</div>
+    <div class="avatar__chip chip--c mono"><i></i>AI replied in 3 s</div>
+    <figcaption class="sr">An illustrated Marvin whose eyes follow your cursor.</figcaption>
   </figure>
-
-  <div class="hero__foot">
-    <p class="hero__lead reveal-up">I'm Marvin. I design and build websites and apps that feel premium, answer your customers with AI, and turn visits into bookings, orders and sales. Strategy, UX, code and copy, all by one person, so nothing gets lost in a handoff.</p>
-    <div class="hero__ctas reveal-up">
-      <a class="btn btn--red magnetic" href="#work" data-cursor="Scroll"><span class="btn__txt" data-roll="See the work">See the work</span><span class="btn__arrow">↓</span></a>
-      <a class="btn btn--line magnetic" href="/scan/?from=marvin" data-cursor="Free"><span class="btn__txt" data-roll="Free leak scan">Free leak scan</span></a>
-    </div>
-  </div>
-
-  <a class="badge" href="#manifesto" aria-label="Scroll down" data-cursor="Down">
-    <svg viewBox="0 0 120 120" class="badge__ring" aria-hidden="true">
-      <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
-      <text><textPath href="#circ">UX DESIGN • AI SYSTEMS • WEB DEVELOPMENT • </textPath></text>
-    </svg>
-    <span class="badge__arrow">↓</span>
-  </a>
 </section>
 
-<!-- MARQUEE -->
-<section class="marquees" aria-label="Skills">
-  <div class="marquee" data-speed="1">
-    <div class="marquee__track">
-      <span>UX Research</span><i>✦</i><span><em>Interface design</em></span><i>✦</i><span>AI Assistants</span><i>✦</i><span><em>Motion</em></span><i>✦</i><span>Web apps</span><i>✦</i><span><em>Conversion</em></span><i>✦</i><span>Design systems</span><i>✦</i>
-    </div>
-  </div>
-  <div class="marquee marquee--alt" data-speed="-1">
-    <div class="marquee__track">
-      <span>Prompt engineering</span><i>●</i><span><em>WebGL</em></span><i>●</i><span>E-commerce</span><i>●</i><span><em>Copywriting</em></span><i>●</i><span>Booking systems</span><i>●</i><span><em>Local SEO</em></span><i>●</i><span>PWAs</span><i>●</i>
-    </div>
-  </div>
+<section class="marquees" aria-label="What I build">
+  <div class="marquee" data-speed="1"><div class="marquee__track"><span>Websites</span><i>✦</i><span><em>Online stores</em></span><i>✦</i><span>AI receptionists</span><i>✦</i><span><em>Chatbots</em></span><i>✦</i><span>AI automations</span><i>✦</i><span><em>Mobile apps</em></span><i>✦</i><span>CRMs</span><i>✦</i><span><em>ERPs</em></span><i>✦</i><span>Booking systems</span><i>✦</i><span><em>WhatsApp ordering</em></span><i>✦</i></div></div>
 </section>
 
-<!-- MANIFESTO -->
 <section class="manifesto" id="manifesto">
-  <p class="mono kicker"><span class="dot"></span>Who is Marvin</p>
-  <p class="manifesto__text" data-words>Most websites look the same and do nothing. I build the other kind: sites that make people trust you in three seconds, tell them exactly what to do next, and have an assistant ready to answer at 3 a.m. Good design is how it works. AI is how it keeps working while you sleep.</p>
-  <div class="manifesto__sign">
-    <span class="mono">Designer · Developer · AI builder</span>
-    <span class="signature">Marvin</span>
-  </div>
+  <p class="kicker"><span class="dot"></span>Here's the deal</p>
+  <p class="manifesto__text" data-words>You don't need a prettier website. You need more customers. Every slow page, every unanswered message and every confusing checkout is money walking to your competitor. I find where it leaks, then build the thing that plugs it. Then I put an AI on it that works the night shift for free.</p>
 </section>
 
-<!-- STATS -->
 <section class="stats" aria-label="In numbers">
-  <div class="stat"><span class="stat__num"><b data-count="50">0</b></span><span class="mono">Live websites &amp; apps</span></div>
-  <div class="stat"><span class="stat__num"><b data-count="7">0</b></span><span class="mono">AI assistants shipped</span></div>
-  <div class="stat"><span class="stat__num"><b data-count="20">0</b>+</span><span class="mono">Industries served</span></div>
-  <div class="stat"><span class="stat__num"><b data-count="1">0</b></span><span class="mono">Person, start to launch</span></div>
+  <div class="stat"><span class="stat__num"><b data-count="50">50</b></span><span class="mono">Live websites &amp; apps</span></div>
+  <div class="stat"><span class="stat__num"><b data-count="7">7</b></span><span class="mono">AI assistants answering right now</span></div>
+  <div class="stat"><span class="stat__num"><b data-count="20">20</b>+</span><span class="mono">Industries</span></div>
+  <div class="stat"><span class="stat__num">0<b class="pct">%</b></span><span class="mono">Commission on your sales</span></div>
 </section>
 
-<!-- WORK: pinned horizontal -->
 <section class="work" id="work">
-  <div class="work__head">
-    <p class="mono kicker"><span class="dot"></span>Selected work · 2024 — 2026</p>
-    <h2 class="h2"><span class="split-line">Work that</span> <span class="split-line"><em>performs.</em></span></h2>
+  <div class="sec-head">
+    <p class="kicker"><span class="dot"></span>Selected work · pick what you need</p>
+    <h2 class="h2">Proof, <em>not promises.</em></h2>
   </div>
-  <div class="work__pin" id="workPin">
-    <div class="work__track" id="workTrack">
-      <article class="card" data-cursor="Open">
-        <a href="/work/haras-la-alhambra/">
-          <div class="card__media"><img loading="lazy" src="/assets/work/haras-la-alhambra-sm.webp" srcset="/assets/work/haras-la-alhambra-sm.webp 800w, /assets/work/haras-la-alhambra.webp 1440w" sizes="(max-width: 700px) 86vw, 46vw" alt="Haras La Alhambra website"></div>
-          <div class="card__meta"><span class="mono">01 · Equestrian · Case study</span><h3>Haras La Alhambra</h3><p>A film plays through the letters of ALHAMBRA. “Spirit”, an AI assistant, answers every visitor.</p></div>
-        </a>
-      </article>
-      <article class="card" data-cursor="Open">
-        <a href="/work/restobar-os/">
-          <div class="card__media"><img loading="lazy" src="/assets/work/restobar-os-sm.webp" srcset="/assets/work/restobar-os-sm.webp 800w, /assets/work/restobar-os.webp 1440w" sizes="(max-width: 700px) 86vw, 46vw" alt="RestoBar OS app"></div>
-          <div class="card__meta"><span class="mono">02 · SaaS · Case study</span><h3>RestoBar OS</h3><p>A restaurant run from the waiters' phones: tickets, kitchen timers, invoicing, the day's close on WhatsApp.</p></div>
-        </a>
-      </article>
-      <article class="card" data-cursor="Visit">
-        <a href="https://ventura-mall.vercel.app/" target="_blank" rel="noopener">
-          <div class="card__media"><img loading="lazy" src="/assets/work/ventura-mall-sm.webp" srcset="/assets/work/ventura-mall-sm.webp 800w, /assets/work/ventura-mall.webp 1440w" sizes="(max-width: 700px) 86vw, 46vw" alt="Ventura Mall website"></div>
-          <div class="card__meta"><span class="mono">03 · Retail · WebGL</span><h3>Ventura Mall</h3><p>18,000 particles spell VENTURA, then scatter into a galaxy as you scroll.</p></div>
-        </a>
-      </article>
-      <article class="card" data-cursor="Visit">
-        <a href="https://fuerzaflow.vercel.app/" target="_blank" rel="noopener">
-          <div class="card__media"><img loading="lazy" src="/assets/work/fuerzaflow-sm.webp" srcset="/assets/work/fuerzaflow-sm.webp 800w, /assets/work/fuerzaflow.webp 1440w" sizes="(max-width: 700px) 86vw, 46vw" alt="FuerzaFlow app"></div>
-          <div class="card__meta"><span class="mono">04 · AI · PWA</span><h3>FuerzaFlow</h3><p>An AI strength coach that adapts every workout and tracks macros from a photo. Six languages.</p></div>
-        </a>
-      </article>
-      <article class="card" data-cursor="Open">
-        <a href="/work/fogo-de-chao/">
-          <div class="card__media"><img loading="lazy" src="/assets/work/fogo-de-chao-sm.webp" srcset="/assets/work/fogo-de-chao-sm.webp 800w, /assets/work/fogo-de-chao.webp 1440w" sizes="(max-width: 700px) 86vw, 46vw" alt="Fogo de Chão website"></div>
-          <div class="card__meta"><span class="mono">05 · Hospitality · Case study</span><h3>Fogo de Chão</h3><p>A churrascaria's ritual, told in six languages, with reservations built in.</p></div>
-        </a>
-      </article>
-      <article class="card" data-cursor="Visit">
-        <a href="https://helibol.vercel.app/es" target="_blank" rel="noopener">
-          <div class="card__media"><img loading="lazy" src="/assets/work/helibol-sm.webp" srcset="/assets/work/helibol-sm.webp 800w, /assets/work/helibol.webp 1440w" sizes="(max-width: 700px) 86vw, 46vw" alt="Helibol website"></div>
-          <div class="card__meta"><span class="mono">06 · Aviation</span><h3>Helibol</h3><p>Where the roads end, they begin. Rescue, cargo and VIP flights since 1988.</p></div>
-        </a>
-      </article>
-      <article class="card" data-cursor="Visit">
-        <a href="https://robin-thicke.vercel.app/" target="_blank" rel="noopener">
-          <div class="card__media"><img loading="lazy" src="/assets/work/robin-thicke-sm.webp" srcset="/assets/work/robin-thicke-sm.webp 800w, /assets/work/robin-thicke.webp 1440w" sizes="(max-width: 700px) 86vw, 46vw" alt="Robin Thicke website"></div>
-          <div class="card__meta"><span class="mono">07 · Music</span><h3>Robin Thicke</h3><p>An artist site for a five-time GRAMMY nominee: the single, the story, the tour.</p></div>
-        </a>
-      </article>
-      <article class="card card--end">
-        <a href="/" data-cursor="Explore">
-          <div class="card__end">
-            <span class="mono">+ 43 more</span>
-            <span class="card__endtitle">See all<br><em>50 projects</em></span>
-            <span class="card__endarrow">→</span>
-          </div>
-        </a>
-      </article>
+  <div class="tabs" role="tablist" aria-label="Type of work">
+    <button class="tab" role="tab" id="tab-websites" aria-controls="panel-websites" aria-selected="true" tabindex="0" data-tab="websites">Websites<sup>6</sup></button>
+    <button class="tab" role="tab" id="tab-stores" aria-controls="panel-stores" aria-selected="false" tabindex="-1" data-tab="stores">Online stores<sup>8</sup></button>
+    <button class="tab" role="tab" id="tab-ai" aria-controls="panel-ai" aria-selected="false" tabindex="-1" data-tab="ai">AI &amp; chatbots<sup>6</sup></button>
+    <button class="tab" role="tab" id="tab-apps" aria-controls="panel-apps" aria-selected="false" tabindex="-1" data-tab="apps">Mobile apps<sup>5</sup></button>
+    <button class="tab" role="tab" id="tab-systems" aria-controls="panel-systems" aria-selected="false" tabindex="-1" data-tab="systems">CRMs &amp; ERPs<sup>6</sup></button>
+    <span class="tabs__ink" aria-hidden="true"></span>
+  </div>
+  
+  <div class="tabpanel" role="tabpanel" id="panel-websites" aria-labelledby="tab-websites">
+    <div class="tabpanel__intro"><p>Your website is your best salesperson or your worst. Most are the worst: slow, vague, and they leave the customer to figure it out. I build the other kind. Fast, clear, and every page ends in one obvious next step.</p><a class="link-u mono" href="/marvin/work/websites/">Every websites project, with the problem and the fix →</a></div>
+    <div class="wgrid">
+      <a class="wcard" href="/marvin/work/websites/#haras-la-alhambra" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>haras-la-alhambra.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/haras-la-alhambra-sm.webp" srcset="/assets/work/haras-la-alhambra-sm.webp 800w, /assets/work/haras-la-alhambra.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Haras La Alhambra: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Equestrian · Santa Cruz</span><h3>Haras La Alhambra</h3><p>One site that sells horses, lessons and events, with an assistant that never misses a question.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/websites/#fogo-de-chao" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>fogo-de-chao-ventura-sur.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/fogo-de-chao-sm.webp" srcset="/assets/work/fogo-de-chao-sm.webp 800w, /assets/work/fogo-de-chao.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Fogo de Chão Ventura Sur: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Restaurant · Santa Cruz</span><h3>Fogo de Chão Ventura Sur</h3><p>Tourists book before they arrive and already know what to order.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/websites/#helibol" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>helibol.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/helibol-sm.webp" srcset="/assets/work/helibol-sm.webp 800w, /assets/work/helibol.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Helibol: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Aviation · Bolivia</span><h3>Helibol</h3><p>Every type of buyer finds their mission and the right contact in seconds.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/websites/#macororo" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>macororo-16-17.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/macororo-sm.webp" srcset="/assets/work/macororo-sm.webp 800w, /assets/work/macororo.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Macororó 16 | 17: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Real estate · Santa Cruz</span><h3>Macororó 16 | 17</h3><p>Buyers tour the building from their phone and arrive knowing which unit they want.</p></div>
+    </a>
+    </div>
+  </div>
+  <div class="tabpanel" role="tabpanel" id="panel-stores" aria-labelledby="tab-stores" hidden>
+    <div class="tabpanel__intro"><p>Marketplaces and delivery apps take up to 30% of every sale and own your customer. Your own store keeps 100% of the money and every customer's number. I build stores people actually finish buying from.</p><a class="link-u mono" href="/marvin/work/stores/">Every online stores project, with the problem and the fix →</a></div>
+    <div class="wgrid">
+      <a class="wcard" href="/marvin/work/stores/#sarumadi" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>sarumadi-srl.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/sarumadi-sm.webp" srcset="/assets/work/sarumadi-sm.webp 800w, /assets/work/sarumadi.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Sarumadi: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Hardware store · Santa Cruz</span><h3>Sarumadi</h3><p>Customers find the right tool without calling, and orders arrive already written out.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/stores/#cosmet" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>cosmet-sable.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/cosmet-sm.webp" srcset="/assets/work/cosmet-sm.webp 800w, /assets/work/cosmet.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Cosmet: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Luxury beauty · Bolivia</span><h3>Cosmet</h3><p>The online store feels as premium as the counter, and it books appointments.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/stores/#iri-cookies" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>iri-cookies.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/iri-cookies-sm.webp" srcset="/assets/work/iri-cookies-sm.webp 800w, /assets/work/iri-cookies.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="IriCookies: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Bakery · Santa Cruz</span><h3>IriCookies</h3><p>One message per order instead of twenty.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/stores/#extracto-importado" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>extracto-importado-beryl.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/extracto-importado-sm.webp" srcset="/assets/work/extracto-importado-sm.webp 800w, /assets/work/extracto-importado.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Extracto Importado: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Fragrance · Bolivia</span><h3>Extracto Importado</h3><p>A store ready for its biggest week of the year, with an assistant doing the nose's job.</p></div>
+    </a>
+    </div>
+  </div>
+  <div class="tabpanel" role="tabpanel" id="panel-ai" aria-labelledby="tab-ai" hidden>
+    <div class="tabpanel__intro"><p>Every unanswered message is a customer who bought from someone else. An AI receptionist answers in seconds, in any language, at 3 a.m. It knows your prices, your stock and your hours, takes the order or the booking, and hands the warm ones to you.</p><a class="link-u mono" href="/marvin/work/ai/">Every AI &amp; chatbots project, with the problem and the fix →</a></div>
+    <div class="wgrid">
+      <a class="wcard" href="/marvin/work/ai/#hattori" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>hattori-rose.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/hattori-sm.webp" srcset="/assets/work/hattori-sm.webp 800w, /assets/work/hattori.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Hattori: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Nikkei restaurant · Santa Cruz</span><h3>Hattori</h3><p>Orders get taken at peak hour without a person typing a word.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/ai/#haciendas-urucu" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>haciendas-urucu.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/haciendas-urucu-sm.webp" srcset="/assets/work/haciendas-urucu-sm.webp 800w, /assets/work/haciendas-urucu.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Haciendas Urucú: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Cattle genetics · Bolivia</span><h3>Haciendas Urucú</h3><p>Every buyer question answered instantly. The sales team only talks to serious buyers.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/ai/#hoteles-rosario" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>rosario-hotels.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/hoteles-rosario-sm.webp" srcset="/assets/work/hoteles-rosario-sm.webp 800w, /assets/work/hoteles-rosario.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Hoteles Rosario: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Hotels · Andes</span><h3>Hoteles Rosario</h3><p>A concierge that never sleeps and a front desk that sees every booking in one place.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/ai/#chickens-kingdom" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>chickens-kingdom.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/chickens-kingdom-sm.webp" srcset="/assets/work/chickens-kingdom-sm.webp 800w, /assets/work/chickens-kingdom.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Chicken's Kingdom: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Fast-food chain · 14 branches</span><h3>Chicken's Kingdom</h3><p>The right order reaches the right branch, without anyone answering the phone.</p></div>
+    </a>
+    </div>
+  </div>
+  <div class="tabpanel" role="tabpanel" id="panel-apps" aria-labelledby="tab-apps" hidden>
+    <div class="tabpanel__intro"><p>An app is only worth it if people open it twice. I design apps around one habit, the thing your customer already wants to do, and make it take three taps instead of ten. They install from the browser or the stores and work offline.</p><a class="link-u mono" href="/marvin/work/apps/">Every mobile apps project, with the problem and the fix →</a></div>
+    <div class="wgrid">
+      <a class="wcard" href="/marvin/work/apps/#fuerzaflow" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>fuerzaflow.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/fuerzaflow-sm.webp" srcset="/assets/work/fuerzaflow-sm.webp 800w, /assets/work/fuerzaflow.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="FuerzaFlow: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Fitness app · 6 languages</span><h3>FuerzaFlow</h3><p>A coach in your pocket that changes the plan when life does.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/apps/#firuwalk" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>firu-walk.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/firuwalk-sm.webp" srcset="/assets/work/firuwalk-sm.webp 800w, /assets/work/firuwalk.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="FiruWalk: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Pet marketplace · Santa Cruz</span><h3>FiruWalk</h3><p>Owners watch the walk live. Trust is built into the product.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/apps/#bloom" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>bloom-habits-two.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/bloom-sm.webp" srcset="/assets/work/bloom-sm.webp 800w, /assets/work/bloom.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Bloom: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Habit app</span><h3>Bloom</h3><p>People come back for the character, and the habit sticks.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/apps/#sccs-sis" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>sccs-sis.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/sccs-sis-sm.webp" srcset="/assets/work/sccs-sis-sm.webp 800w, /assets/work/sccs-sis.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="SCCS SIS: the live site"></div>
+      <div class="wcard__meta"><span class="mono">School system · Santa Cruz</span><h3>SCCS SIS</h3><p>Every student in one place, for teachers and families.</p></div>
+    </a>
+    </div>
+  </div>
+  <div class="tabpanel" role="tabpanel" id="panel-systems" aria-labelledby="tab-systems" hidden>
+    <div class="tabpanel__intro"><p>Off-the-shelf software makes your team work its way. Then you pay per seat, forever, for features nobody uses. I build the system your business actually runs on: orders, customers, stock, staff and reports, on the phones your team already has.</p><a class="link-u mono" href="/marvin/work/systems/">Every CRMs &amp; ERPs project, with the problem and the fix →</a></div>
+    <div class="wgrid">
+      <a class="wcard" href="/marvin/work/systems/#restobar-os" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>restobar-os.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/restobar-os-sm.webp" srcset="/assets/work/restobar-os-sm.webp 800w, /assets/work/restobar-os.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="RestoBar OS: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Restaurant ERP · Bolivia</span><h3>RestoBar OS</h3><p>The owner runs the restaurant from their phone, even when they're not there.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/systems/#zapi-piza" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>zapi-piza.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/zapi-piza-sm.webp" srcset="/assets/work/zapi-piza-sm.webp 800w, /assets/work/zapi-piza.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="Zapi Piza: the live site"></div>
+      <div class="wcard__meta"><span class="mono">Pizza chain · 9 branches</span><h3>Zapi Piza</h3><p>One board for every order, and a customer list the business owns.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/systems/#sccs-student-os" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>sccs-student-os.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/sccs-student-os-sm.webp" srcset="/assets/work/sccs-student-os-sm.webp 800w, /assets/work/sccs-student-os.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="SCCS Student OS: the live site"></div>
+      <div class="wcard__meta"><span class="mono">School staff system</span><h3>SCCS Student OS</h3><p>A referral takes under a minute, and nothing gets lost.</p></div>
+    </a>
+      <a class="wcard" href="/marvin/work/systems/#sccs-sis" data-cursor="Read">
+      <div class="shot"><div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>sccs-sis.vercel.app</span></div><img loading="lazy" decoding="async" src="/assets/work/sccs-sis-sm.webp" srcset="/assets/work/sccs-sis-sm.webp 800w, /assets/work/sccs-sis.webp 1440w" sizes="(max-width: 760px) 92vw, 46vw" width="800" height="500" alt="SCCS SIS: the live site"></div>
+      <div class="wcard__meta"><span class="mono">School system · Santa Cruz</span><h3>SCCS SIS</h3><p>Every student in one place, for teachers and families.</p></div>
+    </a>
     </div>
   </div>
 </section>
 
-<!-- SERVICES -->
 <section class="services" id="services">
-  <div class="services__head">
-    <p class="mono kicker"><span class="dot"></span>What I do</p>
-    <p class="services__intro reveal-up">Five disciplines, one person. Hover a row to see it in the wild.</p>
+  <div class="sec-head">
+    <p class="kicker"><span class="dot"></span>What I build</p>
+    <h2 class="h2">Five ways to <em>make more money.</em></h2>
   </div>
   <ol class="svc" id="svc">
     <li class="svc__row" data-img="/assets/work/haras-la-alhambra-sm.webp">
-      <span class="svc__n mono">01</span>
-      <h3 class="svc__t">UX &amp; Interface <em>Design</em></h3>
-      <p class="svc__d">Research, flows, wireframes and interfaces that make people trust you in three seconds and know exactly what to do next.</p>
-      <span class="svc__arrow">↗</span>
+      <a href="/marvin/work/websites/" class="svc__link">
+        <span class="svc__n mono">01</span>
+        <span class="svc__t">Websites</span>
+        <span class="svc__d">More enquiries from the same traffic. <span class="svc__price">From US$2,900</span></span>
+        <img class="svc__thumb" loading="lazy" src="/assets/work/haras-la-alhambra-xs.webp" alt="" width="480" height="300">
+        <span class="svc__arrow" aria-hidden="true">↗</span>
+      </a>
     </li>
-    <li class="svc__row" data-img="/assets/work/haciendas-urucu-sm.webp">
-      <span class="svc__n mono">02</span>
-      <h3 class="svc__t">AI Assistants &amp; <em>Agents</em></h3>
-      <p class="svc__d">Assistants trained on your business that answer questions, take orders and book visits in any language, then hand over to you.</p>
-      <span class="svc__arrow">↗</span>
+    <li class="svc__row" data-img="/assets/work/sarumadi-sm.webp">
+      <a href="/marvin/work/stores/" class="svc__link">
+        <span class="svc__n mono">02</span>
+        <span class="svc__t">Online stores</span>
+        <span class="svc__d">Keep 100% of every sale. <span class="svc__price">From US$3,800</span></span>
+        <img class="svc__thumb" loading="lazy" src="/assets/work/sarumadi-xs.webp" alt="" width="480" height="300">
+        <span class="svc__arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    <li class="svc__row" data-img="/assets/work/hattori-sm.webp">
+      <a href="/marvin/work/ai/" class="svc__link">
+        <span class="svc__n mono">03</span>
+        <span class="svc__t">AI receptionists</span>
+        <span class="svc__d">Every message answered in seconds. 24/7. <span class="svc__price">From US$1,290 + US$69/month</span></span>
+        <img class="svc__thumb" loading="lazy" src="/assets/work/hattori-xs.webp" alt="" width="480" height="300">
+        <span class="svc__arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    <li class="svc__row" data-img="/assets/work/fuerzaflow-sm.webp">
+      <a href="/marvin/work/apps/" class="svc__link">
+        <span class="svc__n mono">04</span>
+        <span class="svc__t">Mobile apps</span>
+        <span class="svc__d">An app on your customer's home screen. <span class="svc__price">Fixed quote after a 20-min call</span></span>
+        <img class="svc__thumb" loading="lazy" src="/assets/work/fuerzaflow-xs.webp" alt="" width="480" height="300">
+        <span class="svc__arrow" aria-hidden="true">↗</span>
+      </a>
     </li>
     <li class="svc__row" data-img="/assets/work/restobar-os-sm.webp">
-      <span class="svc__n mono">03</span>
-      <h3 class="svc__t">Web Apps &amp; <em>Systems</em></h3>
-      <p class="svc__d">Point-of-sale, booking engines, student systems and installable apps, built around how your team actually works.</p>
-      <span class="svc__arrow">↗</span>
-    </li>
-    <li class="svc__row" data-img="/assets/work/ventura-mall-sm.webp">
-      <span class="svc__n mono">04</span>
-      <h3 class="svc__t">Motion &amp; <em>Storytelling</em></h3>
-      <p class="svc__d">Cinematic scrolling, WebGL and microinteractions that make people feel the experience before they book.</p>
-      <span class="svc__arrow">↗</span>
-    </li>
-    <li class="svc__row" data-img="/assets/work/don-corte-fino-sm.webp">
-      <span class="svc__n mono">05</span>
-      <h3 class="svc__t">Conversion &amp; <em>Growth</em></h3>
-      <p class="svc__d">Direct ordering with 0% commission, local SEO, Google reviews and copy that sells. Measured, then improved.</p>
-      <span class="svc__arrow">↗</span>
+      <a href="/marvin/work/systems/" class="svc__link">
+        <span class="svc__n mono">05</span>
+        <span class="svc__t">CRMs</span>
+        <span class="svc__d">One place to run the business. From your phone. <span class="svc__price">Fixed quote after a 20-min call</span></span>
+        <img class="svc__thumb" loading="lazy" src="/assets/work/restobar-os-xs.webp" alt="" width="480" height="300">
+        <span class="svc__arrow" aria-hidden="true">↗</span>
+      </a>
     </li>
   </ol>
-  <div class="services__foot"><a class="link-u mono" href="/services/">Every service, with prices →</a></div>
 </section>
 
-<!-- AI -->
 <section class="ai" id="ai">
   <div class="ai__glow" aria-hidden="true"></div>
+  <div class="sec-head">
+    <p class="kicker"><span class="dot"></span>The AI part</p>
+    <h2 class="h2">Your best employee <em>never sleeps.</em></h2>
+    <p class="sec-lead">It's 3 a.m. You're asleep. Your AI receptionist just answered a price question, booked a table and sent a warm lead to your WhatsApp. It knows your menu, your rooms, your catalog. It speaks your customer's language. It costs less than a day of a salary, per month.</p>
+  </div>
   <div class="ai__grid">
-    <div class="ai__copy">
-      <p class="mono kicker"><span class="dot"></span>The AI specialist part</p>
-      <h2 class="h2"><span class="split-line">Your best employee</span> <span class="split-line"><em>never sleeps.</em></span></h2>
-      <p class="ai__lead reveal-up">Every site I build can come with an assistant that knows your business inside out: your menu, your herd, your rooms, your syllabus. It answers in the visitor's language, in seconds, and sends the warm leads straight to your WhatsApp.</p>
-      <ul class="ai__list">
-        <li class="reveal-up"><b>Marvin</b><span>knows every animal at Haciendas Urucú</span></li>
-        <li class="reveal-up"><b>HattorIA</b><span>takes Nikkei orders to WhatsApp</span></li>
-        <li class="reveal-up"><b>Spirit</b><span>guides visitors through Haras La Alhambra</span></li>
-        <li class="reveal-up"><b>Mr Marvin</b><span>tutors AP History students on every page</span></li>
-        <li class="reveal-up"><b>FuerzaFlow</b><span>coaches strength training around your week</span></li>
-      </ul>
-    </div>
-
-    <div class="chat" id="chat" aria-label="Example AI assistant conversation">
-      <div class="chat__top">
-        <span class="chat__dots"><i></i><i></i><i></i></span>
-        <span class="mono">assistant · online</span>
-        <span class="chat__live mono"><i class="pulse"></i>live</span>
+    <div class="grind" id="grind" aria-label="Animated scene: Marvin's AI working through the night">
+      <div class="grind__sky" aria-hidden="true"><span class="grind__moon"></span><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="grind__clock mono" aria-hidden="true"><span id="grindClock">03:00</span> <small>AM</small></div>
+      <div class="grind__toon"><svg class="toon toon--grind" viewBox="0 0 400 480" role="img" aria-label="Illustrated Marvin" data-toon>
+  <defs>
+    <radialGradient id="grind-skin" cx=".45" cy=".38" r=".75"><stop offset="0" stop-color="#e7b38c"/><stop offset=".65" stop-color="#cf9067"/><stop offset="1" stop-color="#a9694a"/></radialGradient>
+    <linearGradient id="grind-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a22"/><stop offset="1" stop-color="#16100d"/></linearGradient>
+    <linearGradient id="grind-hood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2323"/><stop offset="1" stop-color="#0b0a0a"/></linearGradient>
+    <radialGradient id="grind-iris" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#8a5a33"/><stop offset=".7" stop-color="#4b2c17"/><stop offset="1" stop-color="#2a170b"/></radialGradient>
+    <clipPath id="grind-eyeL"><ellipse cx="160" cy="232" rx="27" ry="31"/></clipPath>
+    <clipPath id="grind-eyeR"><ellipse cx="240" cy="232" rx="27" ry="31"/></clipPath>
+  </defs>
+  <g class="toon__body">
+    <path d="M44 480c8-74 62-112 156-112s148 38 156 112z" fill="url(#grind-hood)"/>
+    <path d="M150 372c14 20 32 30 50 30s36-10 50-30" fill="none" stroke="#2b2626" stroke-width="10" stroke-linecap="round"/>
+    <path d="M110 404c-6 22-8 46-6 76M290 404c6 22 8 46 6 76" stroke="#2b2626" stroke-width="4" fill="none" opacity=".7"/>
+    <rect x="168" y="300" width="64" height="80" rx="26" fill="#b87a55"/>
+    <path d="M120 388c0-46 36-70 80-70s80 24 80 70" fill="none" stroke="#ff3831" stroke-width="12" stroke-linecap="round" opacity=".95"/>
+    <rect x="102" y="382" width="34" height="46" rx="14" fill="#ff3831"/><rect x="264" y="382" width="34" height="46" rx="14" fill="#ff3831"/>
+  </g>
+  <g class="toon__head">
+    <path d="M94 214c-12-86 36-136 110-136 76 0 122 50 108 136-6-24-16-40-30-50H124c-14 10-24 26-30 50z" fill="url(#grind-hair)"/>
+    <ellipse cx="108" cy="240" rx="20" ry="28" fill="#c4825b"/><ellipse cx="292" cy="240" rx="20" ry="28" fill="#c4825b"/>
+    <path d="M200 104c66 0 104 46 104 116 0 74-44 128-104 128S96 294 96 220c0-70 38-116 104-116z" fill="url(#grind-skin)"/>
+    <ellipse cx="146" cy="278" rx="20" ry="12" fill="#ff6a5c" opacity=".28"/><ellipse cx="254" cy="278" rx="20" ry="12" fill="#ff6a5c" opacity=".28"/>
+    <path class="toon__hair" d="M98 214c-6-74 40-118 106-118 62 0 104 40 104 112-10-28-30-48-58-54-6 14-22 22-40 22 10-8 12-18 8-26-30 18-72 22-100 14-8 14-14 30-20 50z" fill="url(#grind-hair)"/>
+    <path d="M150 128c22-14 62-18 92-6M236 150c10-8 12-18 8-26" stroke="#6a4c3c" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+    <g class="toon__brows">
+      <rect class="toon__brow" x="132" y="196" width="50" height="11" rx="5.5" fill="#22160f" transform="rotate(-6 157 191)"/>
+      <rect class="toon__brow" x="218" y="196" width="50" height="11" rx="5.5" fill="#22160f" transform="rotate(6 243 191)"/>
+    </g>
+    <g class="toon__eyes">
+      <ellipse cx="160" cy="232" rx="27" ry="31" fill="#fffef6"/><ellipse cx="240" cy="232" rx="27" ry="31" fill="#fffef6"/>
+      <g clip-path="url(#grind-eyeL)"><g class="toon__pupil" data-eye="L" transform="translate(0 10)"><circle cx="160" cy="234" r="16" fill="url(#grind-iris)"/><circle cx="160" cy="234" r="8" fill="#0c0705"/><circle cx="166" cy="227" r="5" fill="#fff"/><circle cx="155" cy="240" r="2.2" fill="#fff" opacity=".8"/></g></g>
+      <g clip-path="url(#grind-eyeR)"><g class="toon__pupil" data-eye="R" transform="translate(0 10)"><circle cx="240" cy="234" r="16" fill="url(#grind-iris)"/><circle cx="240" cy="234" r="8" fill="#0c0705"/><circle cx="246" cy="227" r="5" fill="#fff"/><circle cx="235" cy="240" r="2.2" fill="#fff" opacity=".8"/></g></g>
+      <g class="toon__lids"><ellipse class="toon__lid" cx="160" cy="232" rx="29" ry="33" fill="#c98a62"/><ellipse class="toon__lid" cx="240" cy="232" rx="29" ry="33" fill="#c98a62"/></g>
+      <path d="M133 222c8-16 46-16 54 0M213 222c8-16 46-16 54 0" stroke="#22160f" stroke-width="4" fill="none" stroke-linecap="round" opacity=".55"/>
+    </g>
+    <path d="M196 252c-6 14-8 24 0 28 6 3 12 2 16-1" fill="none" stroke="#9b5d3d" stroke-width="5" stroke-linecap="round"/>
+    <g class="toon__mouth">
+      <path d="M164 298c18 22 54 22 72 0-8 30-64 30-72 0z" fill="#5b1d16"/>
+      <path d="M170 299c16 8 44 8 60 0l-2 8c-18 6-38 6-56 0z" fill="#fff"/>
+      <path d="M182 318c10 4 26 4 36 0" stroke="#ff7b6b" stroke-width="6" stroke-linecap="round" fill="none" opacity=".8"/>
+    </g>
+    <path d="M128 314c18 40 52 52 72 52s54-12 72-52" fill="none" stroke="#2a1b14" stroke-width="3" opacity=".18"/>
+  </g>
+</svg></div>
+      <div class="grind__desk" aria-hidden="true">
+        <div class="grind__laptop"><div class="grind__screen"><i></i><i></i><i></i><i></i></div></div>
+        <div class="grind__hands"><i></i><i></i></div>
+        <div class="grind__mug"><span></span><span></span><span></span></div>
       </div>
+      <ul class="grind__feed mono" id="grindFeed" aria-hidden="true"></ul>
+    </div>
+    <div class="chat" id="chat" aria-label="Example conversation with an AI receptionist">
+      <div class="chat__top"><span class="chat__dots"><i></i><i></i><i></i></span><span class="mono">AI receptionist</span><span class="chat__live mono"><i class="pulse"></i>live</span></div>
       <div class="chat__body" id="chatBody"></div>
       <div class="chat__input mono"><span id="chatTyping">Ask anything…</span><span class="caret"></span></div>
     </div>
   </div>
+  <ul class="ai__list">
+    <li><a href="/marvin/work/ai/#hattori"><b>HattorIA</b><span>takes Nikkei orders straight to the kitchen's WhatsApp</span><i aria-hidden="true">→</i></a></li><li><a href="/marvin/work/ai/#bencar"><b>Kleber</b><span>answers Apple buyers from the live catalog</span><i aria-hidden="true">→</i></a></li><li><a href="/marvin/work/ai/#hoteles-rosario"><b>Rosar-IA</b><span>runs the concierge desk for four hotels</span><i aria-hidden="true">→</i></a></li><li><a href="/marvin/work/ai/#haciendas-urucu"><b>Marvin</b><span>knows every animal at Haciendas Urucú</span><i aria-hidden="true">→</i></a></li><li><a href="/marvin/work/ai/#chickens-kingdom"><b>Pollit-IA</b><span>routes chicken orders to the right branch</span><i aria-hidden="true">→</i></a></li>
+  </ul>
+  <div class="ai__cta"><a class="btn btn--red btn--lg" href="/marvin/work/ai/">See the AI receptionists <span class="btn__arrow">→</span></a><button class="btn btn--line btn--lg" type="button" data-open-rx>Try mine now</button></div>
 </section>
 
-<!-- PROCESS: stacking cards -->
 <section class="process" id="process">
-  <div class="process__head">
-    <p class="mono kicker"><span class="dot"></span>How it works</p>
-    <h2 class="h2"><span class="split-line">From first call</span> <span class="split-line"><em>to launch day.</em></span></h2>
+  <div class="sec-head">
+    <p class="kicker"><span class="dot"></span>How it works</p>
+    <h2 class="h2">From first call <em>to launch day.</em></h2>
   </div>
   <div class="stack">
     <article class="step" style="--i:0">
       <span class="step__n">01</span>
-      <div><h3>Listen</h3><p>A call about your business, your customers and what's costing you money today. You leave with a plan, even if we don't work together.</p></div>
+      <div class="step__body"><h3>Free 20-minute call</h3><p>We talk about your business, your customers and where you're losing money today. You leave with a plan, even if we never work together.</p><p class="step__you"><b>Your part:</b> 20 minutes and your honest numbers.</p></div>
       <span class="mono step__t">Day 1</span>
     </article>
     <article class="step" style="--i:1">
       <span class="step__n">02</span>
-      <div><h3>Design</h3><p>Flows and a clickable design you can try on your phone. We change it until it feels obvious to your customers.</p></div>
-      <span class="mono step__t">Week 1–2</span>
+      <div class="step__body"><h3>Plan &amp; fixed price</h3><p>You get a written plan: what we build, what it costs, when it launches. One fixed price. No hourly surprises.</p><p class="step__you"><b>Your part:</b> A yes, or questions.</p></div>
+      <span class="mono step__t">Within 48 h</span>
     </article>
     <article class="step" style="--i:2">
       <span class="step__n">03</span>
-      <div><h3>Build &amp; train</h3><p>Fast code, real content and an AI assistant trained on your business, tested on real devices in both languages.</p></div>
-      <span class="mono step__t">Week 2–4</span>
+      <div class="step__body"><h3>Design you can click</h3><p>A clickable design on your phone before any code. We change it until it feels obvious to your customers.</p><p class="step__you"><b>Your part:</b> Feedback. Two rounds is usually enough.</p></div>
+      <span class="mono step__t">Week 1–2</span>
     </article>
     <article class="step" style="--i:3">
       <span class="step__n">04</span>
-      <div><h3>Launch &amp; grow</h3><p>Go live, connect Google, measure what visitors do, and keep improving what makes you money.</p></div>
-      <span class="mono step__t">Ongoing</span>
+      <div class="step__body"><h3>Build &amp; train the AI</h3><p>Fast code, real content, payments, WhatsApp, and an AI assistant trained on your business. Tested on real phones, in every language.</p><p class="step__you"><b>Your part:</b> Photos, prices and logins. I chase the rest.</p></div>
+      <span class="mono step__t">Week 2–5</span>
+    </article>
+    <article class="step" style="--i:4">
+      <span class="step__n">05</span>
+      <div class="step__body"><h3>Launch &amp; grow</h3><p>Go live, connect Google, watch what visitors actually do, and keep fixing what makes you money.</p><p class="step__you"><b>Your part:</b> Nothing. Answer the new customers.</p></div>
+      <span class="mono step__t">Launch day →</span>
     </article>
   </div>
+  <div class="process__more"><a class="link-u mono" href="/marvin/process/">The full process, prices and guarantees →</a></div>
 </section>
 
-<!-- WALL -->
-<section class="wall" aria-label="All projects">
-  <div class="wall__title">
-    <h2 class="h2 h2--center"><span class="split-line">Fifty projects.</span> <span class="split-line"><em>One standard.</em></span></h2>
+<section class="offer" id="offer">
+  <div class="sec-head">
+    <p class="kicker"><span class="dot"></span>The risk is on me</p>
+    <h2 class="h2">If it doesn't work, <em>I fix it free.</em></h2>
   </div>
+  <div class="offer__grid">
+    <div class="guar"><span class="guar__n mono">01</span><h3>Love-It Guarantee</h3><p>Don't love the design? I redesign it from scratch, free, and add an upgrade on top.</p></div>
+    <div class="guar"><span class="guar__n mono">02</span><h3>On-Time Guarantee</h3><p>Late launch? You get a free month of care for every week I'm late.</p></div>
+    <div class="guar"><span class="guar__n mono">03</span><h3>You own everything</h3><p>Code, domain, content and data are yours. No lock-in, no hostage fees.</p></div>
+  </div>
+  <div class="offer__prices">
+    <div class="pkg"><span class="mono">2–3 weeks</span><h3>Presence</h3><p class="pkg__price">US$2,900</p><p>New businesses and anyone with an outdated site</p></div>
+    <div class="pkg"><span class="mono">4–5 weeks</span><h3>Full House</h3><p class="pkg__price">US$5,900</p><p>Businesses that take bookings, orders or enrolments</p></div>
+    <div class="pkg"><span class="mono">7–9 weeks</span><h3>Flagship</h3><p class="pkg__price">US$11,900</p><p>Brands that want to lead their category</p></div>
+    <div class="pkg pkg--custom"><span class="mono">Fixed quote</span><h3>Apps, CRMs &amp; ERPs</h3><p class="pkg__price">20-min call</p><p>Scoped together. One fixed price before any work starts.</p></div>
+  </div>
+  <p class="offer__fine mono">Pay in your own currency by card or bank transfer, in installments. <a class="link-u" href="/marvin/process/#pricing">Full pricing →</a></p>
+</section>
+
+<section class="wall" aria-label="All projects">
+  <div class="wall__title"><h2 class="h2 h2--center">Fifty projects. <em>One standard.</em></h2></div>
   <div class="wall__cols" id="wallCols"></div>
 </section>
 
-<!-- CTA -->
-<section class="cta" id="contact">
-  <p class="mono kicker kicker--center"><span class="dot"></span>Four new projects a month</p>
-  <h2 class="cta__title">
-    <span class="split-line">Let's build</span>
-    <span class="split-line"><em>something</em> <span class="outline">unreal.</span></span>
-  </h2>
-  <a class="cta__btn magnetic" href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" data-cursor="WhatsApp">
-    <span class="cta__btnfill"></span>
-    <span class="cta__btntxt">Start a project</span>
-  </a>
-  <div class="cta__alt mono">
-    <a class="link-u" href="/scan/?from=marvin">Free revenue leak scan</a>
-    <a class="link-u" href="/#pricing">Pricing</a>
-    <a class="link-u" href="https://github.com/marvinmcv-svg" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</section>
 
+<section class="band" aria-label="Book a call">
+  <p class="kicker"><span class="dot"></span>4 new projects a month</p>
+  <h2 class="band__title">Let's build something <em>that pays for itself.</em></h2>
+  <p class="band__sub">Book a free 20-minute call. You'll leave with a plan to get more customers from your website, even if we never work together.</p>
+  <div class="band__ctas">
+    <a class="btn btn--red btn--lg" href="/marvin/book/">Book a free call <span class="btn__arrow">→</span></a>
+    <a class="btn btn--line btn--lg" href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp me</a>
+  </div>
+  <p class="band__fine mono">Google Meet · Zoom · WhatsApp · English or Spanish</p>
+</section>
 </main>
 
 <footer class="foot">
-  <div class="foot__big" aria-hidden="true"><span>MARVIN</span></div>
-  <div class="foot__row mono">
-    <span>© <span id="year">2026</span> Marvz Studio</span>
-    <span>Designed &amp; built by Marvin, with AI</span>
-    <a href="#top" class="link-u" data-cursor="Up">Back to top ↑</a>
+  <div class="foot__grid">
+    <div>
+      <p class="foot__brand">Marvin <span>/ Marvz Studio</span></p>
+      <p class="foot__line">Websites, stores, apps, systems and AI that pay for themselves. Built in Santa Cruz, Bolivia, for businesses everywhere.</p>
+    </div>
+    <nav aria-label="Services"><p class="mono">Work</p><a href="/marvin/work/websites/">Websites</a><a href="/marvin/work/stores/">Online stores</a><a href="/marvin/work/ai/">AI &amp; chatbots</a><a href="/marvin/work/apps/">Mobile apps</a><a href="/marvin/work/systems/">CRMs &amp; ERPs</a></nav>
+    <nav aria-label="Studio"><p class="mono">Studio</p><a href="/marvin/process/">How it works</a><a href="/marvin/process/#pricing">Pricing</a><a href="/marvin/book/">Book a call</a><a href="/scan/?from=marvin">Free leak scan</a><a href="/">Portfolio canvas</a></nav>
+    <nav aria-label="Contact"><p class="mono">Talk</p><a href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp</a><a href="/marvin/book/">Google Meet / Zoom</a><a href="https://github.com/marvinmcv-svg" target="_blank" rel="noopener">GitHub</a></nav>
   </div>
+  <div class="foot__big" aria-hidden="true">MARVIN</div>
+  <div class="foot__row mono"><span>© <span data-year>2026</span> Marvz Studio</span><span>Designed &amp; built by Marvin, with AI</span></div>
 </footer>
 
 <script src="/marvin/vendor/gsap.min.js" defer></script>
 <script src="/marvin/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/marvin/vendor/lenis.min.js" defer></script>
-<script src="/marvin/marvin.js" defer></script>
+
+<div class="rx" id="rx" data-state="closed">
+  <button class="rx__fab" id="rxFab" aria-controls="rxPanel" aria-expanded="false">
+    <span class="rx__face" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ff3831"/><path d="M32 13c13 0 20 8 20 21 0 13-9 22-20 22S12 47 12 34c0-13 7-21 20-21z" fill="#d9996f"/><path d="M12 33c-2-15 6-24 20-24 12 0 20 6 21 17-3-5-7-8-12-9-7 3-15 3-22 1-4 3-6 9-7 15z" fill="#21160f"/><ellipse cx="25" cy="35" rx="4.6" ry="5.4" fill="#fff"/><ellipse cx="39" cy="35" rx="4.6" ry="5.4" fill="#fff"/><circle cx="25.5" cy="36" r="2.8" fill="#2a170b"/><circle cx="39.5" cy="36" r="2.8" fill="#2a170b"/><path d="M26 45c4 4 8 4 12 0" stroke="#5b1d16" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></span>
+    <span class="rx__fabtxt"><b>Ask my AI receptionist</b><small><i class="pulse"></i>Prices, projects, timelines</small></span>
+  </button>
+  <section class="rx__panel" id="rxPanel" role="dialog" aria-modal="false" aria-label="AI receptionist" hidden>
+    <header class="rx__head">
+      <span class="rx__face" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ff3831"/><path d="M32 13c13 0 20 8 20 21 0 13-9 22-20 22S12 47 12 34c0-13 7-21 20-21z" fill="#d9996f"/><path d="M12 33c-2-15 6-24 20-24 12 0 20 6 21 17-3-5-7-8-12-9-7 3-15 3-22 1-4 3-6 9-7 15z" fill="#21160f"/><ellipse cx="25" cy="35" rx="4.6" ry="5.4" fill="#fff"/><ellipse cx="39" cy="35" rx="4.6" ry="5.4" fill="#fff"/><circle cx="25.5" cy="36" r="2.8" fill="#2a170b"/><circle cx="39.5" cy="36" r="2.8" fill="#2a170b"/><path d="M26 45c4 4 8 4 12 0" stroke="#5b1d16" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></span>
+      <div><b>Marvin's AI receptionist</b><small><i class="pulse"></i>Online · replies in seconds</small></div>
+      <button class="rx__close" id="rxClose" aria-label="Close chat">×</button>
+    </header>
+    <div class="rx__log" id="rxLog" aria-live="polite"></div>
+    <div class="rx__chips" id="rxChips"></div>
+    <form class="rx__form" id="rxForm" autocomplete="off">
+      <label class="sr" for="rxInput">Your question</label>
+      <input id="rxInput" name="q" maxlength="600" placeholder="Ask about prices, projects, timelines…" enterkeyhint="send">
+      <button aria-label="Send">↑</button>
+    </form>
+    <div class="rx__foot mono"><a href="/marvin/book/">Book a call</a><a href="https://wa.me/59177165787?text=Hi%20Marvin%2C%20I%20saw%20your%20site%20and%20I'd%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener">WhatsApp Marvin</a></div>
+  </section>
+</div>
+<script type="module" src="/marvin/site.js?v=4"></script>
+<script src="/marvin/marvin.js?v=4" defer></script>
 </body>
 </html>

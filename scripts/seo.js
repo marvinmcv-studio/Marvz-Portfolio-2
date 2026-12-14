@@ -27,6 +27,7 @@ fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="
   <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
 ${["services", "scan"].flatMap((p) => ["", "es/"].map((l) => `  <url><loc>${SITE}/${p}/${l}</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>`)).join("\n")}
   <url><loc>${SITE}/marvin/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+${["work/", "work/websites/", "work/stores/", "work/ai/", "work/apps/", "work/systems/", "process/", "book/"].map((p) => `  <url><loc>${SITE}/marvin/${p}</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>`).join("\n")}
 ${CASES.flatMap((c) => ["", "es/"].map((l) => `  <url><loc>${SITE}/work/${c.slug}/${l}</loc><lastmod>${today}</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>`)).join("\n")}
 </urlset>
 `);
