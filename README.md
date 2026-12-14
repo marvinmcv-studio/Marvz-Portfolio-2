@@ -145,13 +145,50 @@ SELECT created_at, qualified, name, business, email, whatsapp, leak, currency, r
 
 The `status` column is there for you to track follow-up (`UPDATE leads SET status = 'contacted' WHERE id = 12;`).
 
-## Marvin page (/marvin/)
+## Marvin website (/marvin/)
 
-A personal page that presents Marvin as a UX web designer and AI specialist: an animated preloader, a split-letter hero with a portrait, scroll-driven marquees, a manifesto that lights up word by word, counters, a pinned horizontal gallery of selected work, a services list with a floating preview on hover, a live AI chat demo, stacking process cards, a wall of all 50 thumbnails, and a magnetic call to action. It links from the main header ("Marvin").
+A full website that presents Marvin and sells the work. It links from the main header ("Marvin").
 
-- Files: `marvin/index.html`, `marvin/marvin.css`, `marvin/marvin.js`. GSAP 3.12.5, ScrollTrigger and Lenis 1.1.13 are hosted on the site in `marvin/vendor/`, so no CDN is needed.
-- **Your photo:** save a portrait (ideally 4:5, about 800×1000) as `assets/marvin.jpg`. Until that file exists, the frame shows an animated "M" monogram instead.
-- Animations are turned off when the visitor has `prefers-reduced-motion` on, and the page still reads fine if the scripts fail to load.
+| Page | What it is |
+|---|---|
+| `/marvin/` | Home: hero with two word wheels ("builds *[websites / online stores / AI receptionists / chatbots / mobile apps / CRMs / ERPs…]* that *[sell / convert / book…]*"), an animated character whose eyes follow the pointer, work tabs by service, services, the night-shift AI scene, stacking process cards, guarantees and prices, and a call to action |
+| `/marvin/work/` | Every service with its best projects |
+| `/marvin/work/websites/`, `stores/`, `ai/`, `apps/`, `systems/` | One page per service. Each project shows the problem, how it was fixed, the steps and the result, with a link to the live site and an "I want one like this" button |
+| `/marvin/process/` | How it works, what the client does at each step, pricing, add-ons, care plans, guarantees and FAQ |
+| `/marvin/book/` | Book a free 20-minute call on Google Meet, Zoom or WhatsApp, at a time shown in the visitor's own time zone |
+
+Every page has the **AI receptionist** (bottom right). It answers questions about projects, prices, timelines and the process, and always points to booking a call or WhatsApp.
+
+### Editing
+
+- **All the content is in `marvin/kb.js`**: services, the projects on each service page (with problem, fix, steps and result), prices, process, guarantees, FAQ, booking hours and the WhatsApp number. The pages, the receptionist and the booking page all read from it. After editing, run:
+
+  ```bash
+  node scripts/marvin-site.js   # rebuilds every page in marvin/
+  node scripts/seo.js           # refreshes sitemap.xml
+  ```
+
+- Prices in `kb.js` mirror `pricing.js`. If you change one, change the other.
+- **Your photo:** save a portrait (4:5, about 800×1000) as `assets/marvin.jpg` and it replaces the illustrated character in the hero. Until then, the character shows.
+- Files: `marvin/marvin.css` (all pages), `marvin/site.js` (menu, reveals, receptionist), `marvin/marvin.js` (home motion), `marvin/book.js` (booking). GSAP, ScrollTrigger and Lenis are in `marvin/vendor/`. Fonts: Bricolage Grotesque, Fraunces, Geist and Geist Mono from Google Fonts.
+
+### Turning on the live AI receptionist and bookings (Cloudflare)
+
+Both work without any setup: the receptionist answers from `kb.js` in the browser, and a booking ends with a pre-written WhatsApp message. To switch on the full versions:
+
+1. **AI receptionist (Claude):** add the secret `ANTHROPIC_API_KEY` under Settings → Variables. `functions/api/assistant.js` then answers with Claude (`claude-opus-5-5`), using only the facts in `kb.js`. With the `DB` binding, each visitor is limited to 30 questions an hour. Add `ASSISTANT_HOSTS` if you test on a preview domain.
+2. **Bookings:** run `migrations/0003_bookings.sql` on the D1 database (it also needs `0002_rate_limits.sql`). `functions/api/book.js` then saves each booking, blocks double-booking of a time, and, with `RESEND_API_KEY`, `LEAD_FROM` and `LEAD_NOTIFY` set, emails you the details so you can send the Meet or Zoom invite. Bookings are in the `bookings` table; set `status` to `cancelled` to free a time.
+3. **Optional live calendar:** put a Google Calendar appointment schedule or Cal.com link in `CONTACT.calendarUrl` in `kb.js` and the booking page offers it too. That route creates Meet or Zoom links automatically.
+
+Hours are Monday to Friday, 9:00–18:00 Bolivia time, in 30-minute starts (`HOURS` in `kb.js`).
+
+### Tests
+
+```bash
+python3 -m http.server 4173 &
+node tests/marvin.e2e.js              # 6 devices, every page: layout, images, links, tabs, word wheels, receptionist, booking
+node tests/marvin.functions.test.mjs  # /api/book and /api/assistant
+```
 
 ## Case studies
 
