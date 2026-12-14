@@ -354,8 +354,8 @@ async function publish(message) {
   }
   // content.js and the SEO blocks in index.html.
   entries.push({ path: "content.js", mode: "100644", type: "blob", content: serializeContent(content) });
-  const html = await gh(repoPath(`/contents/index.html?ref=${head}`), { raw: true });
-  entries.push({ path: "index.html", mode: "100644", type: "blob", content: MarvzSEO.apply(html, content.projects) });
+  const html = await gh(repoPath(`/contents/projects/index.html?ref=${head}`), { raw: true });
+  entries.push({ path: "projects/index.html", mode: "100644", type: "blob", content: MarvzSEO.apply(html, content.projects) });
 
   const newTree = await gh(repoPath("/git/trees"), { method: "POST", body: { base_tree: commit.tree.sha, tree: entries } });
   const newCommit = await gh(repoPath("/git/commits"), { method: "POST", body: { message: message || "Update portfolio from admin", tree: newTree.sha, parents: [head] } });

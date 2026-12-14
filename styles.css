@@ -559,3 +559,8 @@ body:has(.overlay.is-open) .wa-float, body:has(.drawer.is-open) .wa-float { opac
 .scan-nudge p { margin: 8px 0 16px; color: var(--cream-60); font-size: 14px; }
 .scan-nudge div { display: flex; align-items: center; gap: 14px; }
 @media (prefers-reduced-motion: reduce) { .scan-nudge { transition: none; } }
+
+/* Concept-work disclaimer (projects canvas) */
+.disclaimer { margin: 14px 0 0; max-width: 520px; font-size: 10.5px; line-height: 1.5; letter-spacing: .02em; text-transform: none; color: var(--cream-60); pointer-events: auto; }
+.disclaimer a { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 720px) { .disclaimer { font-size: 10px; } }
