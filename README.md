@@ -145,6 +145,14 @@ SELECT created_at, qualified, name, business, email, whatsapp, leak, currency, r
 
 The `status` column is there for you to track follow-up (`UPDATE leads SET status = 'contacted' WHERE id = 12;`).
 
+## Marvin page (/marvin/)
+
+A personal page that presents Marvin as a UX web designer and AI specialist: an animated preloader, a split-letter hero with a portrait, scroll-driven marquees, a manifesto that lights up word by word, counters, a pinned horizontal gallery of selected work, a services list with a floating preview on hover, a live AI chat demo, stacking process cards, a wall of all 50 thumbnails, and a magnetic call to action. It links from the main header ("Marvin").
+
+- Files: `marvin/index.html`, `marvin/marvin.css`, `marvin/marvin.js`. GSAP 3.12.5, ScrollTrigger and Lenis 1.1.13 are hosted on the site in `marvin/vendor/`, so no CDN is needed.
+- **Your photo:** save a portrait (ideally 4:5, about 800×1000) as `assets/marvin.jpg`. Until that file exists, the frame shows an animated "M" monogram instead.
+- Animations are turned off when the visitor has `prefers-reduced-motion` on, and the page still reads fine if the scripts fail to load.
+
 ## Case studies
 
 Three projects have a full case study page: Haras La Alhambra, Fogo de Chão Ventura Sur and RestoBar OS. Each page is at `/work/<slug>/`, with a Spanish version at `/work/<slug>/es/`.
