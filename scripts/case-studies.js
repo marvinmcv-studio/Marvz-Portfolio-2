@@ -17,7 +17,7 @@ const CASES = [
   {
     slug: "haras-la-alhambra",
     name: "Haras La Alhambra",
-    url: "https://haras-la-alhambra.vercel.app/",
+    url: "https://haras-la-alhambra.marvinmcv.workers.dev/",
     shots: { phone: "haras-m", a: "haras-linajes", b: "haras-noches" },
     en: {
       sector: "Equestrian",
@@ -79,7 +79,7 @@ const CASES = [
   {
     slug: "fogo-de-chao",
     name: "Fogo de Chão Ventura Sur",
-    url: "https://fogo-de-chao-ventura-sur.vercel.app/es",
+    url: "https://fogo-de-chao-ventura-sur.marvinmcv.workers.dev/es",
     shots: { phone: "fogo-m", a: "fogo-cortes", b: "fogo-reservar" },
     en: {
       sector: "Hospitality",
@@ -141,7 +141,7 @@ const CASES = [
   {
     slug: "restobar-os",
     name: "RestoBar OS",
-    url: "https://restobar-os.vercel.app/",
+    url: "https://restobar-os.marvinmcv.workers.dev/",
     shots: { phone: "resto-m", a: "resto-entrar" },
     en: {
       sector: "Restaurants · SaaS",

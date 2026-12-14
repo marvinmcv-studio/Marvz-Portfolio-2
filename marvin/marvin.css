@@ -579,7 +579,7 @@ main, .foot { position: relative; z-index: 2; }
   .offer__grid, .learn__grid { grid-template-columns: 1fr; }
   .offer__prices--full { grid-template-columns: 1fr; max-width: 560px; }
   .addons { grid-template-columns: 1fr; }
-  .case { grid-template-columns: 1fr; }
+  .case { grid-template-columns: minmax(0, 1fr); }
   .case__media { position: relative; top: auto; }
   .gets { grid-template-columns: 1fr; }
   .book { grid-template-columns: 1fr; padding-top: 100px; }

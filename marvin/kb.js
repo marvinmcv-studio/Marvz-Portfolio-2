@@ -81,7 +81,7 @@ export const CATEGORIES = [
 /* ------------------------------------------------------------------ */
 export const PROJECTS = {
   "haras-la-alhambra": {
-    name: "Haras La Alhambra", sector: "Equestrian · Santa Cruz", url: "https://haras-la-alhambra.vercel.app/", caseUrl: "/work/haras-la-alhambra/",
+    name: "Haras La Alhambra", sector: "Equestrian · Santa Cruz", url: "https://haras-la-alhambra.marvinmcv.workers.dev/", caseUrl: "/work/haras-la-alhambra/",
     tags: ["Art direction", "Scroll film", "AI assistant", "Bilingual"],
     problem: "Thirty years of champion Arabian and Spanish horses, and nothing online that looked as good as the animals. Buyers, riders and parents all wanted different things and had no clear path to any of them.",
     fix: "A cinematic, bilingual site that plays a film through the letters of ALHAMBRA, gives every visitor their own path (bloodlines, riding school, events) and ends each one in a booked visit. “Spirit”, an AI assistant, answers questions at any hour.",
@@ -89,7 +89,7 @@ export const PROJECTS = {
     result: "One site that sells horses, lessons and events, with an assistant that never misses a question.",
   },
   "fogo-de-chao": {
-    name: "Fogo de Chão Ventura Sur", sector: "Restaurant · Santa Cruz", url: "https://fogo-de-chao-ventura-sur.vercel.app/es", caseUrl: "/work/fogo-de-chao/",
+    name: "Fogo de Chão Ventura Sur", sector: "Restaurant · Santa Cruz", url: "https://fogo-de-chao-ventura-sur.marvinmcv.workers.dev/es", caseUrl: "/work/fogo-de-chao/",
     tags: ["Restaurant", "Reservations", "6 languages", "CMS"],
     problem: "A churrascaria in a mall full of tourists, with a menu that only made sense if a waiter explained it. Reservations came by phone, in one language.",
     fix: "A warm, editorial site that explains the ritual before guests arrive: the cuts, the Market Table, the weekly specials. Reservations go straight to WhatsApp, in six languages.",
@@ -97,7 +97,7 @@ export const PROJECTS = {
     result: "Tourists book before they arrive and already know what to order.",
   },
   helibol: {
-    name: "Helibol", sector: "Aviation · Bolivia", url: "https://helibol.vercel.app/es",
+    name: "Helibol", sector: "Aviation · Bolivia", url: "https://helibol.marvinmcv.workers.dev/es",
     tags: ["Corporate", "Fleet", "Bilingual", "Lead generation"],
     problem: "A helicopter operator flying since 1988, selling to mining companies, rescue teams and VIPs, with a site that didn't say any of that clearly.",
     fix: "A bold site organised by mission (energy and mining, MEDEVAC, firefighting, cargo, VIP) with the fleet, the safety record and a 24/7 emergency line one tap away.",
@@ -105,7 +105,7 @@ export const PROJECTS = {
     result: "Every type of buyer finds their mission and the right contact in seconds.",
   },
   macororo: {
-    name: "Macororó 16 | 17", sector: "Real estate · Santa Cruz", url: "https://macororo-16-17.vercel.app/",
+    name: "Macororó 16 | 17", sector: "Real estate · Santa Cruz", url: "https://macororo-16-17.marvinmcv.workers.dev/",
     tags: ["Real estate", "3D scroll", "Unit explorer"],
     problem: "Two 37-floor towers to sell off-plan. Buyers can't walk through a building that isn't finished.",
     fix: "A launch site with a 3D scroll sequence and a live explorer of floors, availability, interiors and views, all on real photography.",
@@ -113,7 +113,7 @@ export const PROJECTS = {
     result: "Buyers tour the building from their phone and arrive knowing which unit they want.",
   },
   "rosario-travel": {
-    name: "Rosario Travel", sector: "Travel · Andes", url: "https://rosario-travel.vercel.app/",
+    name: "Rosario Travel", sector: "Travel · Andes", url: "https://rosario-travel.marvinmcv.workers.dev/",
     tags: ["Booking engine", "AI concierge", "6 languages", "Team portal"],
     problem: "Private journeys across the Andes sold over long email threads. Every quote took days, and travellers drifted off to agencies that answered faster.",
     fix: "A scroll-driven film follows the route, journeys book with live departures, and Rosario AI plans trips in six languages. The team runs bookings, stays and leads from its own portal.",
@@ -129,7 +129,7 @@ export const PROJECTS = {
     result: "Engineers and procurement teams see proof first, then ask for a quote.",
   },
   sarumadi: {
-    name: "Sarumadi", sector: "Hardware store · Santa Cruz", url: "https://sarumadi-srl.vercel.app/",
+    name: "Sarumadi", sector: "Hardware store · Santa Cruz", url: "https://sarumadi-srl.marvinmcv.workers.dev/",
     tags: ["E-commerce", "500 products", "AI shopping assistant", "WhatsApp orders"],
     problem: "500 tools from a dozen brands, and customers who know the job, not the part number. They called, waited, and often gave up.",
     fix: "An online store where shoppers search by department and brand, or just describe the job to an AI assistant that finds the right product. The cart goes to WhatsApp as a ready order.",
@@ -145,7 +145,7 @@ export const PROJECTS = {
     result: "The online store feels as premium as the counter, and it books appointments.",
   },
   "iri-cookies": {
-    name: "IriCookies", sector: "Bakery · Santa Cruz", url: "https://iri-cookies.vercel.app/",
+    name: "IriCookies", sector: "Bakery · Santa Cruz", url: "https://iri-cookies.marvinmcv.workers.dev/",
     tags: ["E-commerce", "Build-a-box", "Scheduling", "WhatsApp"],
     problem: "Every order was a WhatsApp back-and-forth: which flavours, how many, what day, what time. Twenty messages per box.",
     fix: "A shop where customers build a box of 6 or 12, pick the day and time, and send one confirmed order to WhatsApp.",
@@ -161,7 +161,7 @@ export const PROJECTS = {
     result: "A store ready for its biggest week of the year, with an assistant doing the nose's job.",
   },
   bencar: {
-    name: "Bencar", sector: "Apple reseller · Bolivia", url: "https://bencar-store.vercel.app/",
+    name: "Bencar", sector: "Apple reseller · Bolivia", url: "https://bencar-store.marvinmcv.workers.dev/",
     tags: ["E-commerce", "3D motion", "AI receptionist", "WhatsApp checkout"],
     problem: "Selling Apple products next to the official store means looking just as premium, and answering every “is it original?” and “do you have it in blue?” instantly.",
     fix: "A 3D logo opens the site, the iPhone plays as you scroll, product pages turn through every angle and colour, and Kleber, an AI receptionist, answers from the live catalog. The bag goes to WhatsApp with totals in dollars and bolivianos.",
@@ -169,7 +169,7 @@ export const PROJECTS = {
     result: "A store that looks the part and answers every question before the customer asks twice.",
   },
   "sccs-store": {
-    name: "SCCS Store", sector: "School store · Santa Cruz", url: "https://sccs-store-app.vercel.app/",
+    name: "SCCS Store", sector: "School store · Santa Cruz", url: "https://sccs-store-app.marvinmcv.workers.dev/",
     tags: ["E-commerce", "Kits", "Pickup"],
     problem: "Back-to-school week meant lines, wrong sizes and parents guessing what their kid needed.",
     fix: "The official school store: families shop by grade, buy discounted kits and pick up at school.",
@@ -177,7 +177,7 @@ export const PROJECTS = {
     result: "Parents order the right kit in minutes and skip the line.",
   },
   "bolivia-fitness": {
-    name: "Bolivia Fitness", sector: "Supplements · 7 cities", url: "https://bolivia-fitness.vercel.app/",
+    name: "Bolivia Fitness", sector: "Supplements · 7 cities", url: "https://bolivia-fitness.marvinmcv.workers.dev/",
     tags: ["E-commerce", "AI coach", "Campaigns", "CRM"],
     problem: "An official distributor in seven cities, competing with fakes and with sellers on social media.",
     fix: "A full store with a Black Friday campaign and countdown, a branch finder, nationwide shipping, and LeonIA, a free AI coach that builds a training plan and recommends supplements.",
@@ -185,7 +185,7 @@ export const PROJECTS = {
     result: "The AI coach gives value first, then recommends what to buy.",
   },
   "don-corte-fino": {
-    name: "Don Corte Fino", sector: "Premium beef · Santa Cruz", url: "https://new-don-corte-fino.vercel.app/en",
+    name: "Don Corte Fino", sector: "Premium beef · Santa Cruz", url: "https://new-don-corte-fino.marvinmcv.workers.dev/en",
     tags: ["E-commerce", "Brand story", "Cut guide", "WhatsApp ordering"],
     problem: "A new breed (Wagyu × Angus) that nobody had heard of, at a premium price.",
     fix: "A brand site and shop that explains Wangus, guides you through every cut, sells signature boxes and takes orders on WhatsApp with delivery across the city.",
@@ -193,7 +193,7 @@ export const PROJECTS = {
     result: "Customers understand why it costs more, and order anyway.",
   },
   hattori: {
-    name: "Hattori", sector: "Nikkei restaurant · Santa Cruz", url: "https://hattori-rose.vercel.app/",
+    name: "Hattori", sector: "Nikkei restaurant · Santa Cruz", url: "https://hatori-eu7.pages.dev/",
     tags: ["AI ordering", "WhatsApp", "Menu", "Art direction"],
     problem: "Orders came in by WhatsApp at the busiest hour, when nobody had time to answer. Slow replies meant lost orders.",
     fix: "HattorIA, an ordering assistant, takes the full order on the website, suggests combos for the group size and sends it straight to the kitchen's WhatsApp. The menu is laid out like a card deck with real photos and prices.",
@@ -201,7 +201,7 @@ export const PROJECTS = {
     result: "Orders get taken at peak hour without a person typing a word.",
   },
   "haciendas-urucu": {
-    name: "Haciendas Urucú", sector: "Cattle genetics · Bolivia", url: "https://haciendas-urucu.vercel.app/es/",
+    name: "Haciendas Urucú", sector: "Cattle genetics · Bolivia", url: "https://haciendas-urucu.marvinmcv.workers.dev/es/",
     tags: ["AI assistant", "Herd catalog", "3 languages", "WhatsApp"],
     problem: "Buyers from Brazil, Paraguay and Bolivia asked the same questions about every animal, in three languages, at all hours.",
     fix: "A site that shows the herd, award-winning genetics and upcoming auctions, with “Marvin”, an AI assistant that knows every animal on the site and connects buyers to sales on WhatsApp.",
@@ -209,7 +209,7 @@ export const PROJECTS = {
     result: "Every buyer question answered instantly. The sales team only talks to serious buyers.",
   },
   "hoteles-rosario": {
-    name: "Hoteles Rosario", sector: "Hotels · Andes", url: "https://rosario-hotels.vercel.app/",
+    name: "Hoteles Rosario", sector: "Hotels · Andes", url: "https://rosario-hotels.marvinmcv.workers.dev/",
     tags: ["AI concierge", "Hotel booking", "Admin panel"],
     problem: "Four hotels, three cities, and guests asking about rooms, prices and transfers around the clock.",
     fix: "Guests check live availability and book online or on WhatsApp. Rosar-IA answers as a 24/7 concierge, and staff run bookings, arrivals and occupancy from an admin panel.",
@@ -225,7 +225,7 @@ export const PROJECTS = {
     result: "The right order reaches the right branch, without anyone answering the phone.",
   },
   spc: {
-    name: "SPC Impresores", sector: "Printing · Bolivia", url: "https://spc-3-0.vercel.app/",
+    name: "SPC Impresores", sector: "Printing · Bolivia", url: "https://spc-3-0.marvinmcv.workers.dev/",
     tags: ["B2B", "Quoting flow", "AI assistant"],
     problem: "Every print job is custom, so every enquiry started with ten questions before a quote was possible.",
     fix: "A services catalog, a step-by-step process and an on-site assistant that gathers the job details and sends a ready-to-quote request to WhatsApp.",
@@ -241,7 +241,7 @@ export const PROJECTS = {
     result: "Customers order in a chat, and the owners see the numbers in one place.",
   },
   fuerzaflow: {
-    name: "FuerzaFlow", sector: "Fitness app · 6 languages", url: "https://fuerzaflow.vercel.app/",
+    name: "FuerzaFlow", sector: "Fitness app · 6 languages", url: "https://fuerzaflow.marvinmcv.workers.dev/",
     tags: ["App", "AI coach", "Offline", "6 languages"],
     problem: "Strength programs are written for perfect weeks. Real weeks have bad sleep, missed days and a hotel gym.",
     fix: "An AI strength coach that builds the program around your days and equipment, adjusts every workout to how you feel, and tracks macros from a photo. It installs from the browser and works offline.",
@@ -249,7 +249,7 @@ export const PROJECTS = {
     result: "A coach in your pocket that changes the plan when life does.",
   },
   firuwalk: {
-    name: "FiruWalk", sector: "Pet marketplace · Santa Cruz", url: "https://firu-walk.vercel.app/",
+    name: "FiruWalk", sector: "Pet marketplace · Santa Cruz", url: "https://firu-walk.marvinmcv.workers.dev/",
     tags: ["App", "Marketplace", "Live GPS", "QR payments"],
     problem: "Owners didn't trust strangers with their dog. Walkers had no way to prove they'd done the walk.",
     fix: "Owners book recurring walks with verified walkers, follow each walk on live GPS, get a photo report at the end and pay by QR. Walkers get their own sign-up and dashboard.",
@@ -257,7 +257,7 @@ export const PROJECTS = {
     result: "Owners watch the walk live. Trust is built into the product.",
   },
   bloom: {
-    name: "Bloom", sector: "Habit app", url: "https://bloom-habits-two.vercel.app/",
+    name: "Bloom", sector: "Habit app", url: "https://bloom-habits-two.marvinmcv.workers.dev/",
     tags: ["App", "React Native", "Gamification", "Character design"],
     problem: "Habit apps get deleted in a week because they feel like homework.",
     fix: "A friendly habit tracker where a little companion grows every time you show up. Cross-platform with Expo and React Native.",
@@ -265,7 +265,7 @@ export const PROJECTS = {
     result: "People come back for the character, and the habit sticks.",
   },
   "sccs-sis": {
-    name: "SCCS SIS", sector: "School system · Santa Cruz", url: "https://sccs-sis.vercel.app/?source=pwa",
+    name: "SCCS SIS", sector: "School system · Santa Cruz", url: "https://sccs-sis.marvinmcv.workers.dev/?source=pwa",
     tags: ["Student system", "Gradebook", "Google Classroom", "Installable app"],
     problem: "Records, grades and family messages lived in five tools for two diplomas, the U.S. one and the Bolivian one.",
     fix: "One student information system for records, grades, Google Classroom and family communication, in English and Spanish, installable on any phone, with search in under 72 ms.",
@@ -281,7 +281,7 @@ export const PROJECTS = {
     result: "Kids learn real electronics without a single broken part.",
   },
   "restobar-os": {
-    name: "RestoBar OS", sector: "Restaurant ERP · Bolivia", url: "https://restobar-os.vercel.app/", caseUrl: "/work/restobar-os/",
+    name: "RestoBar OS", sector: "Restaurant ERP · Bolivia", url: "https://restobar-os.marvinmcv.workers.dev/", caseUrl: "/work/restobar-os/",
     tags: ["ERP", "POS", "Kitchen display", "Roles"],
     problem: "Paper tickets, a kitchen that loses orders at peak hour, and an owner who finds out how the day went the next morning.",
     fix: "A restaurant operating system: waiters take orders on their own phones, each ticket goes to its kitchen station with a timer, invoicing is built in, and the day's close goes to the owner on WhatsApp.",
@@ -289,7 +289,7 @@ export const PROJECTS = {
     result: "The owner runs the restaurant from their phone, even when they're not there.",
   },
   "zapi-piza": {
-    name: "Zapi Piza", sector: "Pizza chain · 9 branches", url: "https://zapi-piza.vercel.app/",
+    name: "Zapi Piza", sector: "Pizza chain · 9 branches", url: "https://zapi-piza.marvinmcv.workers.dev/",
     tags: ["Back office", "CRM", "Live orders", "AI assistant"],
     problem: "Orders from the website, WhatsApp and the phone, tracked in three places, and no record of who the customers were.",
     fix: "A site and back office: customers order through Zapi-IA, staff get a live orders board, manual orders, a customer CRM and an 86 list for sold-out items.",
@@ -297,7 +297,7 @@ export const PROJECTS = {
     result: "One board for every order, and a customer list the business owns.",
   },
   "sccs-student-os": {
-    name: "SCCS Student OS", sector: "School staff system", url: "https://sccs-student-os.vercel.app/welcome",
+    name: "SCCS Student OS", sector: "School staff system", url: "https://sccs-student-os.marvinmcv.workers.dev/welcome",
     tags: ["Dashboard", "Learning support", "Bilingual"],
     problem: "Discipline, learning support and behavior tracked in spreadsheets, and accommodations lost between teachers.",
     fix: "One calm, bilingual workspace where accommodations travel with the student and a referral goes from the morning dashboard to a compliant record in under a minute.",
