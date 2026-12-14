@@ -1,7 +1,8 @@
 /* End-to-end check of the /marvin/ website on desktop, laptop, tablet and phones.
  *
  *   python3 -m http.server 4173 &        # from the repo root
- *   node tests/marvin.e2e.js             # or BASE_URL=https://… node tests/marvin.e2e.js
+ *   node tests/marvin.e2e.js             # or BASE_URL=https://marvzstudio.com node tests/marvin.e2e.js
+ *                                        # (on a live site, bookings and AI calls are stubbed)
  *
  * Checks, on every device: no script errors or broken requests, no sideways scrolling, nothing cut
  * off at the edge, every image loads, internal links resolve, the hero word wheels turn without
@@ -33,7 +34,7 @@ function check(dev, name, ok, detail = "") {
   results.push({ dev, name, ok });
   console.log(`${ok ? "  ✓" : "  ✗"} [${dev}] ${name}${detail ? ` (${detail})` : ""}`);
 }
-const IGNORE = [/\/assets\/marvin\.jpg$/, /fonts\.g/, /\/api\/(assistant|book)$/]; // photo is optional; APIs answer 404/501 on a static server
+const IGNORE = [/\/assets\/marvin\.jpg$/, /fonts\.g/, /cloudflareinsights\.com/, /\/api\/(assistant|book)$/]; // photo is optional; APIs answer 404/501 on a static server
 
 async function layoutProblems(page) {
   return page.evaluate(() => {
@@ -75,6 +76,11 @@ async function run(browser, [dev, opts]) {
   console.log(`\n${dev}`);
   const ctx = await browser.newContext({ ...opts, reducedMotion: "no-preference" });
   await ctx.route("https://wa.me/**", (r) => r.fulfill({ status: 200, contentType: "text/html", body: "WhatsApp" }));
+  // Against a live site, never create real bookings or spend AI credit: answer the APIs locally.
+  if (!/localhost|127\.0\.0\.1/.test(BASE)) {
+    await ctx.route("**/api/book", (r) => (r.request().method() === "POST" ? r.fulfill({ status: 503, contentType: "application/json", body: '{"error":"test"}' }) : r.continue()));
+    await ctx.route("**/api/assistant", (r) => r.fulfill({ status: 503, contentType: "application/json", body: '{"reply":""}' }));
+  }
   const page = await ctx.newPage();
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
