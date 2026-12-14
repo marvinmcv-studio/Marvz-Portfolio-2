@@ -2,7 +2,7 @@
 
 A bird's-eye, draggable canvas of every website and app I've built. Visitors can open any project in a detail drawer and click through to the live site. The layout is inspired by agency "labs" portfolios.
 
-It's static HTML, CSS and JS with no build step, so it deploys as-is. Cloudflare Pages is the intended host (see Deploy). `vercel.json` is still in the repo for the existing Vercel project; Pages ignores it and uses `_headers` instead.
+It's static HTML, CSS and JS with no build step, so it deploys as-is. It's hosted on Cloudflare Pages (see Deploy). `vercel.json` is left over from the old Vercel host; Pages ignores it and uses `_headers` instead.
 
 ## Run locally
 
@@ -22,7 +22,7 @@ The easy way is the admin page at **/admin** (https://marvzstudio.com/admin/). S
 - edit everything as JSON for anything the forms don't cover (like the case-study list);
 - preview unpublished changes on the real site, then publish.
 
-Publishing makes one commit to this repo (content.js, the SEO blocks in index.html and any new images), so Vercel deploys it automatically and the admin tells you when it's live. Unpublished changes are kept in that browser until you publish or discard them.
+Publishing makes one commit to this repo (content.js, the SEO blocks in index.html and any new images), so Cloudflare Pages deploys it automatically and the admin tells you when it's live. Unpublished changes are kept in that browser until you publish or discard them.
 
 **Token:** create a fine-grained token at GitHub → Settings → Developer settings → Fine-grained tokens, with access to only this repository and **Contents: Read and write**. It stays in your browser and is only sent to GitHub. Without a valid token the admin page can't read or change anything.
 
@@ -88,7 +88,7 @@ The first writes `funnel/prices.js` and the four pages in `services/` and `scan/
 
 ### Saving leads (Cloudflare, one-time setup)
 
-Two Pages Functions in `functions/api/` run on Cloudflare Pages (not on the old Vercel project, where the scan still works but leads only go to WhatsApp):
+Two Pages Functions in `functions/api/` run on Cloudflare Pages:
 
 - `POST /api/lead` saves each lead in a D1 database and, if email is set up, notifies you ("🔥 Qualified lead" in the subject when it is). A copy to the visitor is sent only after Cloudflare Turnstile passes, the lead is stored, and that address is still under its daily cap. The function rejects bad or oversized input, ignores bots that fill a hidden field, allows 6 leads an hour per connection, and stops accepting leads once the daily cap is reached (100 a day unless you change it).
 - `GET /api/lead` returns the public Turnstile site key and nothing else. The scan uses it to draw the widget.
@@ -246,7 +246,7 @@ The whole site, including the WhatsApp message, is in English and Spanish. Visit
 - `assets/og.jpg` is the 1200×630 preview image shown when the link is shared on WhatsApp, iMessage, LinkedIn or X.
 - `index.html` has a canonical URL, Open Graph and Twitter tags, and JSON-LD (the studio plus every project). It also has a `<noscript>` list of all projects, which search engines and visitors without JavaScript see.
 - `robots.txt`, `sitemap.xml` and `site.webmanifest` (home-screen icons) are in the root.
-- `_headers` (Cloudflare Pages) caches `/assets` for a week and adds the same security headers as `vercel.json`. Pages does not read `vercel.json`; that file stays so the current Vercel project is unchanged.
+- `_headers` (Cloudflare Pages) caches `/assets` for a week and adds the same security headers as `vercel.json`. Pages does not read `vercel.json`; it is a leftover from the old Vercel host.
 - The public origin is `https://marvzstudio.com`, set in `index.html`, the case study pages under `work/`, `robots.txt`, `sitemap.xml`, `scripts/seo.js`, `scripts/case-studies.js` and `admin/seo-core.js`. After editing those generators, run `node scripts/seo.js` and `node scripts/case-studies.js`.
 
 ## Test
@@ -279,4 +279,6 @@ Cloudflare Pages, free plan, connected to this GitHub repo. No build step. The P
 
 Custom domains, both added on the Pages project (Cloudflare issues the certificates): `marvzstudio.com` as the primary hostname, and `marvzstudio.co.uk`. Both serve this same static site. Point DNS using the records Pages shows after each domain is added. There is no redirect between the two domains in the repo.
 
-`vercel.json` is unchanged and unused by Pages. Publishing from `/admin` still commits to GitHub; Pages rebuilds that commit. The admin screen's wording still mentions Vercel.
+`vercel.json` is unused by Pages. Publishing from `/admin` commits to GitHub and Pages rebuilds that commit. The admin screen's wording still mentions Vercel.
+
+The old Vercel project (`marvz-portfolio-2`) has no custom domains and is set to skip every build, so it no longer deploys this repo. To unlink it completely: Vercel → the project → Settings → Git → Disconnect.
